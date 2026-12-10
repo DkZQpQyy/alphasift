@@ -1680,8 +1680,8 @@ def render_readme(summary: dict[str, Any]) -> str:
         "the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 "
         "trading days against its market benchmark.",
         "",
-        "**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: "
-        "[ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · "
+        "**Dashboard:** https://dkzqpqyy.github.io/alphasift/ · Code: "
+        "[DkZQpQyy/alphasift](https://github.com/DkZQpQyy/alphasift) · "
         f"Updated {_clean_text(sum_obj.get('generated_at')) or '-'} · {_non_neg_int(sum_obj.get('run_count'))} saved runs",
         "",
         f"> For research only, not investment advice. From {switch_d}, entry uses `next_open` "
@@ -1724,7 +1724,7 @@ def _atom_escape_attr(value: str) -> str:
 
 
 def _resolve_dashboard_url(dashboard_url: str | None = None) -> str:
-    default_url = "https://alphasift.zhulinsen.tech/"
+    default_url = "https://dkzqpqyy.github.io/alphasift/"
     raw = dashboard_url if dashboard_url is not None else os.getenv("ALPHASIFT_DASHBOARD_URL")
     base = _clean_text(raw)
     if not base or not base.lower().startswith(("http://", "https://")):
