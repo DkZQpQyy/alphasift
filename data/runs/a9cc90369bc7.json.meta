@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "run_id": "a9cc90369bc7",
+  "strategy": "quality_value",
+  "market": "cn",
+  "strategy_version": "1.2",
+  "strategy_category": "value",
+  "created_at": "2026-12-10T14:10:02.703650+00:00",
+  "picks": 5,
+  "snapshot_count": 5581,
+  "after_filter_count": 95,
+  "snapshot_source": "em_datacenter",
+  "source_error_count": 0,
+  "source_errors": [],
+  "degradation_count": 0,
+  "degradation": [],
+  "llm_ranked": false,
+  "llm_coverage": null,
+  "daily_enriched": true,
+  "daily_enrich_count": 315,
+  "daily_source_counts": {
+    "pack": 315
+  },
+  "daily_quality_flag_counts": {
+    "invalid_ohlc": 37
+  },
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/a9cc90369bc7.json",
+  "report_path": "track/data/runs/a9cc90369bc7.md"
+}
