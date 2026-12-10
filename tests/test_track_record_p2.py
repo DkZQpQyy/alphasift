@@ -734,7 +734,7 @@ assert.strictEqual(brief.topRows.length, 3);
 assert.strictEqual(brief.bottomRow.strategy, "blue_chip");
 
 const mdZh = api.buildShareMarkdown(brief, "zh");
-assert(mdZh.includes("2026-12-04") && mdZh.includes("+4.14%") && mdZh.includes("-4.11%") && mdZh.includes("alphasift.zhulinsen.tech"));
+assert(mdZh.includes("2026-12-04") && mdZh.includes("+4.14%") && mdZh.includes("-4.11%") && mdZh.includes("dkzqpqyy.github.io/alphasift"));
 const mdEn = api.buildShareMarkdown(brief, "en");
 assert(mdEn.includes("AlphaSift Live Track Record") && mdEn.includes("Honest Lagging Strategy"));
 
