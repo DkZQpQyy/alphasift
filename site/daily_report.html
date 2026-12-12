@@ -247,7 +247,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
     <div class="meta-row">
       <span><span data-i18n="meta_tdate">交易日</span> <b>2026-12-11</b></span>
       <span>· <span data-i18n="meta_pdate">数据包</span> <code>2026-12-11</code></span>
-      <span class="badge ok" data-i18n="badge_sync">数据同步</span>
+      <span class="badge warn" data-i18n="badge_stale">旧包降级</span>
       <span>· <span data-i18n="meta_policy">口径：</span><code data-i18n="policy_cn_slice">仅A股 · 情绪仅切片观察</code></span>
     </div>
     <nav class="sec-pills no-print" aria-label="Section navigation">
@@ -260,25 +260,25 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
       <a class="sec-pill" href="#patterns" data-i18n="nav_patterns">形态雷达</a>
     </nav>
   </header>
-  
-  
+  <div class="stale-banner" data-i18n="stale_banner" data-i18n-vars="{&quot;pack&quot;: &quot;2026-12-11&quot;, &quot;exp&quot;: &quot;2026-12-12&quot;, &quot;reason&quot;: &quot;pack_trade_date=2026-12-11 &lt; expected_trade_date=2026-12-12&quot;}">⚠️ <b>旧包降级模式</b>：数据包日期 <code>2026-12-11</code> 落后于目标交易日 <code>2026-12-12</code>（pack_trade_date=2026-12-11 &lt; expected_trade_date=2026-12-12），数据仅供观察，已自动拦截未强制 IM 推送。</div>
+  <div class="notice"><span data-i18n="deg_prefix">降级说明：</span>Announcement screening: 002245 announcement: Response ended prematurely；Stale pack: pack_trade_date=2026-12-11 &lt; expected_trade_date=2026-12-12</div>
   
     <section class="panel brief-box" id="brief">
       <div class="sec-head"><h2 data-i18n="sec_brief">盘后要点综述</h2><span class="badge ai" data-i18n="brief_badge_llm" data-i18n-vars="{&quot;model&quot;: &quot;deepseek-chat&quot;}">AI 深度合成 · deepseek-chat</span></div>
-      <div class="brief-headline">启动阶段宽度温和偏多，涨停57家、封板率73%，但收益中枢仅0.17%，结构性轮动特征明显，银行与低估值防守方向集中度偏高。</div>
+      <div class="brief-headline">启动阶段宽度温和偏多，涨停57家、封板率73%，但数据包为陈旧快照，跨策略共识集中于低估值与银行，需警惕集中度与质押风险</div>
       <div class="grid two-col">
         <div class="sub-panel">
           <h3 class="subhead" data-i18n="sub_regime">盘面宽度与情绪</h3>
-          <p class="prose">全市场上涨占比52.41%，中位收益0.17%，收益分布集中于-3%至+3%区间（合计4493家），极端涨跌两端均有限，属温和偏多的启动结构而非普涨。非ST涨停57家、跌停5家，封板率73.08%，最高连板5板，前日涨停股次日平均收益2.14%，短线情绪尚可但接力强度一般。成交额1.72万亿元，量能中性。快讯端证监会查处晶华微财务造假并启动退市程序，退市风险警示个案对壳资源与绩差股情绪形成压制，监管趋严基调延续。</p>
+          <p class="prose">全市场上涨占比52.41%、中位涨幅0.17%，收益分布以0至3%区间2470家为主，跌超3%仅456家，属温和偏多的启动结构而非普涨。非ST涨停57家、跌停5家，封板率73.08%，最高连板5板，前日涨停股次日平均收益2.14%，短线赚钱效应尚可但未过热。成交额17247.17亿元，量能中性。快讯层面北交所新股募资创新高、纳斯达克100成分调整、谷歌暂停数据标注合作等，对A股直接催化有限，主题热度缺失与结构性轮动特征一致。需注意数据包标记为陈旧快照，盘面结论仅作参考。</p>
         </div>
         <div class="sub-panel">
           <h3 class="subhead" data-i18n="sub_consensus">策略共振与 AI 观察</h3>
-          <p class="prose">跨策略共识集中于TCL科技（低波质量、稳健价值、缩量回踩三策略共振，估值合理、流动性佳但动量中性）、中远海特与东航物流（稳健价值叠加缩量回踩，估值与反转因子双优）、广汇能源（均衡多因子与稳健价值，但存在质押冻结高风险旗标）、华电新能（资金热度与放量突破，当日涨2.17%但主力净流出需警惕）。行业上银行占12.1%居首，汽车、港口航运各6.1%，防守与低估值风格集中。AI侧在均衡多因子与资金热度中引入赛轮轮胎、巨化股份等低估值、量比温和标的，并对质押与资金流出标的降权，蓝筹收益质量与双低选股AI与规则重合度高，差异主要体现在红旗过滤。</p>
+          <p class="prose">跨策略共识集中在TCL科技（低波质量、稳健价值、缩量回踩三策略共振，均分71.53）、中远海特与东航物流（稳健价值+缩量回踩）、广汇能源（均衡多因子+稳健价值）、华电新能（资金热度+放量突破）。行业集中度上银行以8只、12.1%占比居首，汽车、港口航运各6.1%，反映策略整体偏向低估值防守。AI相对规则的分歧主要在均衡多因子与资金热度（重合率42.9%），AI剔除广汇能源、德方纳米等，增配赛轮轮胎、巨化股份等估值与量比更均衡标的；双低策略AI增配长沙银行。配对AI与规则的超额样本均不足10天，暂无法评估AI边际贡献。</p>
         </div>
       </div>
       <div class="grid two-col" style="margin-top:10px;">
-        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_risk">风险提示</h3><ul class="bullet-list"><li>广汇能源存在控股股东质押冻结高风险旗标，且被均衡多因子AI侧剔除，需关注事件进展</li><li>银行板块在双低选股与蓝筹收益质量中高度集中，同受净息差与资产质量周期驱动，分散度不足</li><li>兴业银行存在不良转让与主力净流出，石头科技RSI超买且持股计划到期，鱼跃医疗集采压力与日线质量瑕疵</li><li>晶华微财务造假退市个案或压制绩差股与壳资源情绪，监管趋严环境下题材接力需谨慎</li></ul></div>
-        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_watch">次日观察点</h3><ul class="bullet-list"><li>次日上涨家数占比能否维持在50%以上，以及涨停家数与封板率是否延续</li><li>前日涨停股次日平均收益能否保持正值，最高连板高度是否突破5板</li><li>银行等低估值防守板块与高动量题材之间的风格切换方向</li><li>广汇能源质押冻结事项及兴业银行资金流向的后续变化</li></ul></div>
+        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_risk">风险提示</h3><ul class="bullet-list"><li>数据包标记为陈旧快照，盘面宽度与涨停数据可能已滞后于最新交易日</li><li>广汇能源存在控股股东质押冻结公告，且被均衡多因子AI端剔除，事件风险未消化</li><li>银行股在双低与蓝筹收益质量策略中高度集中，同受净息差与资产质量周期驱动，分散度不足</li><li>兴业银行不良转让与主力净流出、石头科技RSI超买及持股计划到期、鱼跃医疗集采压力等个股风险旗标</li><li>AI与规则配对样本不足10天，AI增益尚无统计验证</li></ul></div>
+        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_watch">次日观察点</h3><ul class="bullet-list"><li>次日上涨家数占比能否维持在50%以上及中位涨幅是否转正扩大</li><li>非ST涨停家数与封板率能否守住70%以上，前日涨停股次日平均收益是否延续正值</li><li>成交额能否较17247亿元水平放大，验证启动阶段量能配合</li><li>银行板块内部是否出现分化，以及广汇能源质押事项后续公告进展</li></ul></div>
       </div>
     </section>
     
@@ -308,7 +308,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
         <h2 data-i18n="sec_news">📰 市场热点与政策快讯</h2>
         <span class="badge">东方财富7x24 · 同花顺快讯</span>
       </div>
-      <ul class="bullet-list"><li><span class="badge">宏观政策</span> <b>中国证监会严肃查处晶华微财务造假案件 依法启动退市程序</b> <span class="dim small">东方财富7x24 12-11 20:23</span></li><li><span class="badge">市场要闻</span> <b>默沙东降胆固醇口服药获欧盟药品评审委员会积极意见</b> <span class="dim small">东方财富7x24 12-11 20:18</span></li><li><span class="badge">市场要闻</span> <b>尚荣医疗：控股孙公司拟投资1.22亿元在埃及设立全资子公司</b> <span class="dim small">东方财富7x24 12-11 20:18</span></li><li><span class="badge">宏观政策</span> <b>晶华微：可能被实施重大违法强制退市 12月15日起被实施退市风险警示A股简称变更为“*ST晶华”</b> <span class="dim small">东方财富7x24 12-11 20:18</span></li><li><span class="badge">市场要闻</span> <b>中粮家佳康：11月商品标猪出栏量43.9万头</b> <span class="dim small">东方财富7x24 12-11 20:12</span></li><li><span class="badge">海外市场</span> <b>Truist Securities将Costco目标价从1,027美元上调至1,048美元</b> <span class="dim small">东方财富7x24 12-11 20:12</span></li></ul>
+      <ul class="bullet-list"><li><span class="badge">市场要闻</span> <b>无锡市委书记蒋锋、市长蔡剑峰见阿斯利康客人</b> <span class="dim small">东方财富7x24 12-12 11:18</span></li><li><span class="badge">市场要闻</span> <b>河北曹妃甸港区：40万吨级矿石码头扩建工程建设正酣</b> <span class="dim small">东方财富7x24 12-12 09:58</span></li><li><span class="badge">海外市场</span> <b>纳斯达克宣布纳斯达克100指数年度成分股调整</b> <span class="dim small">东方财富7x24 12-12 09:08</span></li><li><span class="badge">宏观政策</span> <b>北交所年内73只新股上市 合计募资249.13亿元创新高</b> <span class="dim small">东方财富7x24 12-12 07:49</span></li><li><span class="badge">板块产业</span> <b>据报道，谷歌暂停与人工智能数据标注公司Mercor的合作</b> <span class="dim small">东方财富7x24 12-12 07:12</span></li><li><span class="badge">海外市场</span> <b>周六你需要知道的隔夜全球要闻：多位美联储官员呼吁继续加息 交易员基本撤销对美联储2027年加息超过两次的押注 OpenAI或于2027年初进行IPO 国际原油期货大跌约6%</b> <span class="dim small">东方财富7x24 12-12 06:15</span></li></ul>
     </section>
     
   
@@ -347,7 +347,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
       <p class="dim small" style="margin:10px 0 0;" data-i18n="pat_wf_boundary_note_stats" data-i18n-vars="{&quot;mid&quot;: &quot;2026-07-17&quot;, &quot;n&quot;: 592}">注：Walk-Forward H1 严格按实际退出日 &lt; 2026-07-17 截断（累计剔除 592 条跨界信号），避免 H2 价格区间泄漏进逆风判定。</p>
     </section>
     
-  <footer><span data-i18n="disclaimer">仅供量化研究与复盘观察，不构成投资建议。</span> · <span data-i18n="footer_tag">量化形态观测与回测基准</span> · <a href="https://github.com/ZhuLinsen/alphasift?utm_source=daily_report_footer" data-i18n="footer_repo">GitHub 开源仓库</a> · <a href="https://github.com/ZhuLinsen/alphasift/discussions?utm_source=daily_report_footer" data-i18n="footer_discuss">策略讨论与反馈</a> · Generated 2026-12-11T12:30:36.262268+00:00</footer>
+  <footer><span data-i18n="disclaimer">仅供量化研究与复盘观察，不构成投资建议。</span> · <span data-i18n="footer_tag">量化形态观测与回测基准</span> · <a href="https://github.com/ZhuLinsen/alphasift?utm_source=daily_report_footer" data-i18n="footer_repo">GitHub 开源仓库</a> · <a href="https://github.com/ZhuLinsen/alphasift/discussions?utm_source=daily_report_footer" data-i18n="footer_discuss">策略讨论与反馈</a> · Generated 2026-12-12T03:34:44.883574+00:00</footer>
 </main>
 <script>
 (function () {
