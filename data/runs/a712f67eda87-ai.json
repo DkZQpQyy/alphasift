@@ -1,0 +1,795 @@
+{
+  "strategy": "oversold_reversal",
+  "market": "cn",
+  "strategy_version": "1.1",
+  "strategy_category": "reversal",
+  "snapshot_count": 5579,
+  "after_filter_count": 190,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "601939",
+      "name": "建设银行",
+      "final_score": 82.9003,
+      "screen_score": 84.50055855263159,
+      "llm_score": 72.0,
+      "ranking_reason": "公告类别为分红融资、无监管负面，跌幅仅-2.2%且成交额25亿居前，防守属性最强。",
+      "risk_summary": "分行不良贷款转让属常规处置，但银行资产质量与息差压力仍需跟踪。",
+      "price": 11.58,
+      "change_pct": -2.2,
+      "amount": 2543095784.0,
+      "total_mv": 3029332417295.0,
+      "turnover_rate": 2.28,
+      "volume_ratio": 1.27,
+      "pe_ratio": 8.51481403,
+      "pb_ratio": 0.82414219,
+      "industry": "银行",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 88.4868,
+        "liquidity": 98.9474,
+        "momentum": 49.35,
+        "reversal": 83.1,
+        "activity": 83.5356,
+        "stability": 71.4,
+        "size": 100.0,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.62,
+      "llm_sector": "银行",
+      "llm_theme": "红利低波+分红回报",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "事件",
+        "sector:银行",
+        "theme:红利低波+分红回报",
+        "style_fit:高价值高流动性，契合错杀修复防守风格"
+      ],
+      "llm_catalysts": [
+        "分红派息实施",
+        "二级资本债赎回完成"
+      ],
+      "llm_risks": [
+        "不良处置"
+      ],
+      "llm_thesis": "半年度分红实施与境外二级资本债赎回落地，事件干净且流动性容量最大。",
+      "llm_style_fit": "高价值高流动性，契合错杀修复防守风格",
+      "llm_watch_items": [
+        "分红到账节奏",
+        "不良率变化"
+      ],
+      "llm_invalidators": [
+        "资产质量超预期恶化"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "不良处置"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality、controlled_reversal；风险: 不良处置"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 4.6
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "不良处置"
+          ],
+          "tags": [
+            "value_quality",
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality",
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "300144",
+      "name": "宋城演艺",
+      "final_score": 78.7415,
+      "screen_score": 82.9024352631579,
+      "llm_score": 70.0,
+      "ranking_reason": "回购增持为干净正向催化，反转因子98.8极高且量比1.4有资金承接，跌幅可控。",
+      "risk_summary": "休闲服务需求弹性大，若客流恢复不及预期则估值23倍PE承压。",
+      "price": 5.37,
+      "change_pct": -3.59,
+      "amount": 653910114.39,
+      "total_mv": 14011352577.0,
+      "turnover_rate": 4.67,
+      "volume_ratio": 1.4,
+      "pe_ratio": 23.61095404,
+      "pb_ratio": 1.88289918,
+      "industry": "休闲服务",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 72.6842,
+        "liquidity": 74.7368,
+        "momentum": 44.8325,
+        "reversal": 98.83,
+        "activity": 80.7055,
+        "stability": 67.23,
+        "size": 57.8947,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.6,
+      "llm_sector": "休闲服务",
+      "llm_theme": "回购注销+服务消费修复",
+      "llm_tags": [
+        "事件",
+        "反转",
+        "消费",
+        "sector:休闲服务",
+        "theme:回购注销+服务消费修复",
+        "style_fit:回购事件+高反转，契合错杀修复"
+      ],
+      "llm_catalysts": [
+        "回购注销推进",
+        "行业主力净流入"
+      ],
+      "llm_risks": [
+        "消费需求波动"
+      ],
+      "llm_thesis": "拟回购股票注销并披露回购股东情况，事件标签为回购增持，无监管负面。",
+      "llm_style_fit": "回购事件+高反转，契合错杀修复",
+      "llm_watch_items": [
+        "回购执行进度",
+        "景区客流数据"
+      ],
+      "llm_invalidators": [
+        "回购方案缩水或终止"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "消费需求波动"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: 消费需求波动"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "消费需求波动"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "601872",
+      "name": "招商轮船",
+      "final_score": 76.4642,
+      "screen_score": 81.77369394736843,
+      "llm_score": 66.0,
+      "ranking_reason": "价值与流动性双高、跌幅小于池内中位，航运板块内相对强弱优于中远海能。",
+      "risk_summary": "运价周期波动大，若原油运输需求走弱则盈利预期下修。",
+      "price": 15.16,
+      "change_pct": -2.45,
+      "amount": 1291532769.0,
+      "total_mv": 122410003690.0,
+      "turnover_rate": 1.06,
+      "volume_ratio": 1.18,
+      "pe_ratio": 8.32970064,
+      "pb_ratio": 2.43073391,
+      "industry": "港口航运",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 74.9382,
+        "liquidity": 91.0526,
+        "momentum": 48.5375,
+        "reversal": 86.35,
+        "activity": 78.7353,
+        "stability": 70.65,
+        "size": 98.4211,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.55,
+      "llm_sector": "港口航运",
+      "llm_theme": "油运散运景气+低估值",
+      "llm_tags": [
+        "价值",
+        "周期",
+        "流动性",
+        "sector:港口航运",
+        "theme:油运散运景气+低估值",
+        "style_fit:低估值高流动性，适合防守型修复"
+      ],
+      "llm_catalysts": [
+        "运价指数上行",
+        "旺季运力紧张"
+      ],
+      "llm_risks": [
+        "周期波动"
+      ],
+      "llm_thesis": "PE仅8.3、流动性91分，跌幅-2.45%相对抗跌，运价景气支撑业绩。",
+      "llm_style_fit": "低估值高流动性，适合防守型修复",
+      "llm_watch_items": [
+        "BDI/VLCC运价",
+        "船队利用率"
+      ],
+      "llm_invalidators": [
+        "运价快速回落"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "周期波动"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: 周期波动"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "周期波动"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 4,
+      "code": "688099",
+      "name": "晶晨股份",
+      "final_score": 71.4007,
+      "screen_score": 82.00112460526317,
+      "llm_score": 58.0,
+      "ranking_reason": "活跃度与流动性突出，但计提减值与CPO概念单日下跌4.29%构成压制。",
+      "risk_summary": "资产减值反映存货或应收压力，概念退潮时高波动放大回撤。",
+      "price": 83.79,
+      "change_pct": -3.61,
+      "amount": 1139799757.0,
+      "total_mv": 35469982381.0,
+      "turnover_rate": 3.19,
+      "volume_ratio": 1.21,
+      "pe_ratio": 24.14939548,
+      "pb_ratio": 4.08742028,
+      "industry": "半导体",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 50.7066,
+        "liquidity": 88.4211,
+        "momentum": 44.7675,
+        "reversal": 98.57,
+        "activity": 85.1714,
+        "stability": 67.17,
+        "size": 82.1053,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.5,
+      "llm_sector": "半导体",
+      "llm_theme": "SoC芯片+CPO概念",
+      "llm_tags": [
+        "成长",
+        "反转",
+        "活跃",
+        "sector:半导体",
+        "theme:SoC芯片+CPO概念",
+        "style_fit:高活跃反转，但需承受概念波动"
+      ],
+      "llm_catalysts": [
+        "业绩说明会",
+        "新品放量"
+      ],
+      "llm_risks": [
+        "资产减值",
+        "概念退潮"
+      ],
+      "llm_thesis": "活跃度85.2最高、反转98.6，杠杆资金净买入，但三季报计提资产减值。",
+      "llm_style_fit": "高活跃反转，但需承受概念波动",
+      "llm_watch_items": [
+        "减值计提后续",
+        "CPO订单"
+      ],
+      "llm_invalidators": [
+        "减值扩大或订单不及预期"
+      ],
+      "risk_score": 20.0,
+      "risk_level": "low",
+      "risk_penalty": 2.4,
+      "risk_flags": [
+        "资产减值",
+        "概念退潮"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: 资产减值、概念退潮"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.4
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "资产减值",
+            "概念退潮"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 5,
+      "code": "600570",
+      "name": "恒生电子",
+      "final_score": 71.2478,
+      "screen_score": 79.74631921052632,
+      "llm_score": 56.0,
+      "ranking_reason": "流动性与反转尚可，但PE32.5价值仅42分，缺乏事件催化。",
+      "risk_summary": "金融IT资本开支放缓，估值偏高缺乏安全垫。",
+      "price": 23.15,
+      "change_pct": -3.14,
+      "amount": 1220019652.0,
+      "total_mv": 43907132799.0,
+      "turnover_rate": 2.76,
+      "volume_ratio": 0.7,
+      "pe_ratio": 32.48167225,
+      "pb_ratio": 4.34445011,
+      "industry": "计算机软件",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 42.1355,
+        "liquidity": 90.0,
+        "momentum": 46.295,
+        "reversal": 95.32,
+        "activity": 82.6773,
+        "stability": 68.58,
+        "size": 88.4211,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.5,
+      "llm_sector": "计算机软件",
+      "llm_theme": "金融IT+估值修复",
+      "llm_tags": [
+        "反转",
+        "流动性",
+        "sector:计算机软件",
+        "theme:金融IT+估值修复",
+        "style_fit:反转修复，但价值支撑弱"
+      ],
+      "llm_catalysts": [
+        "券商IT投入",
+        "AI应用落地"
+      ],
+      "llm_risks": [
+        "估值偏高"
+      ],
+      "llm_thesis": "反转95.3、流动性90，跌幅-3.14%属普跌，无监管负面。",
+      "llm_style_fit": "反转修复，但价值支撑弱",
+      "llm_watch_items": [
+        "订单增速",
+        "毛利率"
+      ],
+      "llm_invalidators": [
+        "订单下滑"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "估值偏高"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: 估值偏高"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "估值偏高"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "a712f67eda87-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "候选池全线下跌且中位-3.4%，弱于全市场上涨67%的背景，属普跌错杀环境，适合在低估值、有回购或分红支撑的标的中做防守型相对排序。",
+  "llm_selection_logic": "优先排雷监管问询与高位炒作，其次看回购分红等事件落地与流动性支撑，最后比较反转因子与价值因子相对强弱。",
+  "llm_portfolio_risk": "名单集中于银行、航运、休闲服务等低估值防守板块，若市场风格转向成长或普跌延续，修复节奏可能偏慢。",
+  "llm_coverage": 1.0,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=12",
+    "Candidate context row errors: fund_flow: provider cooldown active (skipped 11 candidates)",
+    "LLM context truncated: trimmed=candidate_collected_context"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [
+    "Portfolio concentration bucket=基建航运: penalized=1, codes=600026:港口航运(-4.5)",
+    "Portfolio concentration bucket=金融: penalized=2, codes=000001:银行(-4.5),600120:银行(-9.0)",
+    "Portfolio concentration bucket=消费: penalized=3, codes=688036:消费电子设备(-4.5),300146:食品(-9.0),600814:零售(-13.5)",
+    "Portfolio concentration bucket=科技电子: penalized=2, codes=300475:电子元件(-4.5),002410:计算机软件(-9.0)",
+    "Portfolio hard cap bucket=基建航运: max=1, deferred=600026",
+    "Portfolio hard cap bucket=金融: max=1, deferred=000001,600120",
+    "Portfolio hard cap bucket=消费: max=1, deferred=688036,300146,600814",
+    "Portfolio hard cap bucket=科技电子: max=1, deferred=300475,002410"
+  ],
+  "saved_path": "track/data/runs/a712f67eda87-ai.json",
+  "created_at": "2026-12-14T08:40:20.716417+00:00",
+  "portfolio_topic_exposure": {
+    "半导体": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "688099"
+      ],
+      "overconcentrated": false
+    },
+    "基建航运": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "601872"
+      ],
+      "overconcentrated": false
+    },
+    "消费": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "300144"
+      ],
+      "overconcentrated": false
+    },
+    "科技电子": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600570"
+      ],
+      "overconcentrated": false
+    },
+    "金融": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "601939"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [
+    {
+      "code": "300568",
+      "name": "星源材质",
+      "bucket": "新能源",
+      "sector": "金属非金属新材料",
+      "final_score": 66.8416
+    },
+    {
+      "code": "300017",
+      "name": "网宿科技",
+      "bucket": "互联网技术",
+      "sector": "互联网技术",
+      "final_score": 63.3408
+    }
+  ],
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {}
+}

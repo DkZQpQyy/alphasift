@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://dkzqpqyy.github.io/alphasift/ · Code: [DkZQpQyy/alphasift](https://github.com/DkZQpQyy/alphasift) · Updated 2026-12-12T11:55:40+00:00 · 49 saved runs
+**Dashboard:** https://dkzqpqyy.github.io/alphasift/ · Code: [DkZQpQyy/alphasift](https://github.com/DkZQpQyy/alphasift) · Updated 2026-12-14T08:41:59+00:00 · 69 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -10,26 +10,26 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 
 | Market | Strategy | Runs | T+5 n | T+5 excess | T+5 beat | T+20 n | T+20 excess | T+20 beat |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| cn | 均衡多因子 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 均衡多因子 | 2 | 0 | – | – | 0 | – | – |
-| cn | 蓝筹收益质量 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 蓝筹收益质量 | 2 | 0 | – | – | 0 | – | – |
-| cn | 资金热度 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 资金热度 | 2 | 0 | – | – | 0 | – | – |
-| cn | 双低选股 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 双低选股 | 2 | 0 | – | – | 0 | – | – |
-| cn | 低波质量 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 低波质量 | 2 | 0 | – | – | 0 | – | – |
-| cn | 趋势质量 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 趋势质量 | 2 | 0 | – | – | 0 | – | – |
-| cn | 超跌反转 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 超跌反转 | 2 | 0 | – | – | 0 | – | – |
-| cn | 稳健价值 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 稳健价值 | 2 | 0 | – | – | 0 | – | – |
-| cn | 缩量回踩 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 缩量回踩 | 2 | 0 | – | – | 0 | – | – |
-| cn | 放量突破 [AI] | 2 | 0 | – | – | 0 | – | – |
-| cn | 放量突破 | 2 | 0 | – | – | 0 | – | – |
+| cn | 均衡多因子 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 均衡多因子 | 3 | 0 | – | – | 0 | – | – |
+| cn | 蓝筹收益质量 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 蓝筹收益质量 | 3 | 0 | – | – | 0 | – | – |
+| cn | 资金热度 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 资金热度 | 3 | 0 | – | – | 0 | – | – |
+| cn | 双低选股 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 双低选股 | 3 | 0 | – | – | 0 | – | – |
+| cn | 低波质量 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 低波质量 | 3 | 0 | – | – | 0 | – | – |
+| cn | 趋势质量 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 趋势质量 | 3 | 0 | – | – | 0 | – | – |
+| cn | 超跌反转 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 超跌反转 | 3 | 0 | – | – | 0 | – | – |
+| cn | 稳健价值 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 稳健价值 | 3 | 0 | – | – | 0 | – | – |
+| cn | 缩量回踩 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 缩量回踩 | 3 | 0 | – | – | 0 | – | – |
+| cn | 放量突破 [AI] | 3 | 0 | – | – | 0 | – | – |
+| cn | 放量突破 | 3 | 0 | – | – | 0 | – | – |
 | hk | 全球低估值 | 1 | 0 | – | – | 0 | – | – |
 | in | 全球低估值 | 1 | 0 | – | – | 0 | – | – |
 | jp | 全球低估值 | 1 | 0 | – | – | 0 | – | – |
@@ -40,7 +40,7 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 
 ## Latest session
 
-- **asia** finished 2026-12-12T03:33:51+00:00: 5/5 strategies ok (10 skipped)
+- **asia** finished 2026-12-14T08:41:17+00:00: 10/10 strategies ok
 - **us** finished 2026-12-12T11:55:29+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
