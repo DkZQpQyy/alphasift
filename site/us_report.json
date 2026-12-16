@@ -7,7 +7,7 @@
     "us"
   ],
   "detail_url": "https://dkzqpqyy.github.io/alphasift/",
-  "generated_at": "2026-12-15T16:07:30.173660+00:00",
+  "generated_at": "2026-12-16T09:55:35.353660+00:00",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
     "blue_chip_income": "蓝筹收益质量",
@@ -344,30 +344,9 @@
   "market_news": {
     "items": [
       {
-        "title": "News 3 Now / Channel 3000 on Facebook: \"The U.S. stock market is holding steadier Friday and recovering some…",
-        "summary": "# News 3 Now / Channel 3000 on Facebook: \"The U.S. stock market is holding steadier Friday and recovering some of its s…",
-        "published_at": "Fri, 11 Dec 2026",
-        "source": "Tavily",
-        "category": "市场要闻"
-      },
-      {
-        "title": "All US Exchanges 52-Week New Highs - Barchart.com",
-        "summary": "# All US Exchanges 52-Week New Highs - Barchart.com * Market Indices * S&P Indices * S&P Sectors * Dow Jones Indices *…",
-        "published_at": "Fri, 11 Dec 2026",
-        "source": "Tavily",
-        "category": "市场要闻"
-      },
-      {
         "title": "Nasdaq",
         "summary": "# Nasdaq www.nasdaq.com Legal name: Nasdaq, Inc. Also known as: nasdaq sox solution Industry: Financial Services Headqu…",
         "published_at": "",
-        "source": "Tavily",
-        "category": "市场要闻"
-      },
-      {
-        "title": "E-mini S&P 500 Futures",
-        "summary": "trading simulator enabled Overview overview Quotes quotes Settlements settlements Volume & OI volume Specs specs Margin…",
-        "published_at": "Sun, 13 Dec 2026",
         "source": "Tavily",
         "category": "市场要闻"
       }
@@ -378,6 +357,6 @@
     "errors": []
   },
   "degradation": [],
-  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-15)｜美股**\n- **美股**（2 组策略 · 2026-12-15）：SMCI Super Mi(80.5分)、FIS Fidelity(80.2分)、PBR-A Petróleo(80.0分)\n**市场快讯**：News 3 Now / Channel 3000 on Facebook: \"The U.S. stock\n🔗 在线交互看板与历史战绩：https://dkzqpqyy.github.io/alphasift/\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 267
+  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-15)｜美股**\n- **美股**（2 组策略 · 2026-12-15）：SMCI Super Mi(80.5分)、FIS Fidelity(80.2分)、PBR-A Petróleo(80.0分)\n**市场快讯**：Nasdaq\n🔗 在线交互看板与历史战绩：https://dkzqpqyy.github.io/alphasift/\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 219
 }
