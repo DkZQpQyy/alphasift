@@ -1,121 +1,151 @@
 {
   "session": "asia",
   "date": "2026-12-17",
-  "finished_at": "2026-12-17T08:37:57+00:00",
+  "finished_at": "2026-12-17T16:47:55+00:00",
   "entries": [
     {
       "market": "cn",
       "strategy": "balanced_alpha",
       "track": "rules",
-      "status": "ok",
-      "run_id": "30feead5ba7c",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
       "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "blue_chip_income",
       "track": "rules",
-      "status": "ok",
-      "run_id": "166f619ddd4f",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
       "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "capital_heat",
       "track": "rules",
-      "status": "ok",
-      "run_id": "39665e775457",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
       "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "dual_low",
       "track": "rules",
-      "status": "ok",
-      "run_id": "51a389c963ba",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
       "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "low_volatility_quality",
       "track": "rules",
-      "status": "ok",
-      "run_id": "d77c03180819",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "momentum_quality",
       "track": "rules",
-      "status": "ok",
-      "run_id": "f032f26230b4",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "oversold_reversal",
       "track": "rules",
-      "status": "ok",
-      "run_id": "e27d0c67c02f",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
       "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "quality_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "b766d15afa46",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "shrink_pullback",
       "track": "rules",
-      "status": "ok",
-      "run_id": "d1d9321dc1cf",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.2
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "volume_breakout",
       "track": "rules",
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-17",
+      "seconds": 0.0
+    },
+    {
+      "market": "hk",
+      "strategy": "global_value",
+      "track": "rules",
       "status": "ok",
-      "run_id": "f6fbf3fce900",
+      "run_id": "dfd26db3a2e1",
       "picks": 5,
-      "snapshot_source": "em_datacenter",
+      "snapshot_source": "yahoo_screener",
       "degradation": 0,
-      "seconds": 0.1
+      "seconds": 0.0
+    },
+    {
+      "market": "jp",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "b85c4c9fbdce",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "kr",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "1cc1c2748e87",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "tw",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "1e390eb8904c",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "in",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "c4331b9efa62",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
     }
   ],
   "effective_dates": {
-    "cn": "2026-12-17"
+    "cn": "2026-12-17",
+    "hk": "2026-12-17",
+    "jp": "2026-12-17",
+    "kr": "2026-12-17",
+    "tw": "2026-12-17",
+    "in": "2026-12-17"
   },
   "ai_entries": [
     {
@@ -123,56 +153,56 @@
       "strategy": "balanced_alpha",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=12; Candidate context row errors: 688778 fund_flow: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。 | fund_flow: provider cooldown active (skipped 6 candidates)",
-      "seconds": 23.0
+      "error": "Candidate context collected rows=12; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.8
     },
     {
       "market": "cn",
       "strategy": "blue_chip_income",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 6 candidates)",
-      "seconds": 4.7
+      "error": "Candidate context collected rows=12; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.8
     },
     {
       "market": "cn",
       "strategy": "capital_heat",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 12 candidates)",
-      "seconds": 9.0
+      "error": "Candidate context collected rows=12; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.7
     },
     {
       "market": "cn",
       "strategy": "dual_low",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 1 candidates)",
-      "seconds": 4.1
+      "error": "Candidate context collected rows=12; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.7
     },
     {
       "market": "cn",
       "strategy": "low_volatility_quality",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 4 candidates)",
-      "seconds": 5.4
+      "error": "Candidate context collected rows=12; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.8
     },
     {
       "market": "cn",
       "strategy": "momentum_quality",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 7 candidates)",
-      "seconds": 5.4
+      "error": "Candidate context collected rows=12; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.8
     },
     {
       "market": "cn",
       "strategy": "oversold_reversal",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 8 candidates)",
-      "seconds": 5.1
+      "error": "Candidate context collected rows=12; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.7
     },
     {
       "market": "cn",
@@ -187,16 +217,16 @@
       "strategy": "shrink_pullback",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=12; Candidate context row errors: fund_flow: provider cooldown active (skipped 5 candidates)",
-      "seconds": 6.3
+      "error": "Candidate context collected rows=12; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.9
     },
     {
       "market": "cn",
       "strategy": "volume_breakout",
       "track": "ai",
       "status": "skipped_llm_degraded",
-      "error": "Candidate context collected rows=8; Candidate context row errors: fund_flow: provider cooldown active (skipped 7 candidates)",
-      "seconds": 8.3
+      "error": "Candidate context collected rows=8; LLM context truncated: trimmed=candidate_collected_context",
+      "seconds": 0.8
     }
   ]
 }

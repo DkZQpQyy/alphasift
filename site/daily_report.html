@@ -247,7 +247,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
     <div class="meta-row">
       <span><span data-i18n="meta_tdate">交易日</span> <b>2026-12-17</b></span>
       <span>· <span data-i18n="meta_pdate">数据包</span> <code>2026-12-17</code></span>
-      <span class="badge ok" data-i18n="badge_sync">数据同步</span>
+      <span class="badge warn" data-i18n="badge_stale">旧包降级</span>
       <span>· <span data-i18n="meta_policy">口径：</span><code data-i18n="policy_cn_slice">仅A股 · 情绪仅切片观察</code></span>
     </div>
     <nav class="sec-pills no-print" aria-label="Section navigation">
@@ -260,12 +260,12 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
       <a class="sec-pill" href="#patterns" data-i18n="nav_patterns">形态雷达</a>
     </nav>
   </header>
-  
-  <div class="notice"><span data-i18n="deg_prefix">降级说明：</span>AI brief fallback: llm_error:LLMClientError:LLM HTTP 402 Payment Required: Insufficient Balance (request_id: ***)</div>
+  <div class="stale-banner" data-i18n="stale_banner" data-i18n-vars="{&quot;pack&quot;: &quot;2026-12-17&quot;, &quot;exp&quot;: &quot;2026-12-18&quot;, &quot;reason&quot;: &quot;pack_trade_date=2026-12-17 &lt; expected_trade_date=2026-12-18&quot;}">⚠️ <b>旧包降级模式</b>：数据包日期 <code>2026-12-17</code> 落后于目标交易日 <code>2026-12-18</code>（pack_trade_date=2026-12-17 &lt; expected_trade_date=2026-12-18），数据仅供观察，已自动拦截未强制 IM 推送。</div>
+  <div class="notice"><span data-i18n="deg_prefix">降级说明：</span>Stale pack: pack_trade_date=2026-12-17 &lt; expected_trade_date=2026-12-18；AI brief fallback: llm_error:LLMClientError:LLM HTTP 402 Payment Required: Insufficient Balance (request_id: ***)</div>
   
     <section class="panel brief-box" id="brief">
       <div class="sec-head"><h2 data-i18n="sec_brief">盘后要点综述</h2><span class="badge accent" data-i18n="brief_badge_rule">规则统计合成</span></div>
-      <div class="brief-headline">盘面处于分歧阶段，上涨 48.9%（中位数 +0.00%），涨跌停 48/8（封板率 61.5%），公告排雷命中 1 只预警</div>
+      <div class="brief-headline">【旧包降级】盘面处于分歧阶段，上涨 48.9%（中位数 +0.00%），涨跌停 48/8（封板率 61.5%），公告排雷命中 1 只预警</div>
       <div class="grid two-col">
         <div class="sub-panel">
           <h3 class="subhead" data-i18n="sub_regime">盘面宽度与情绪</h3>
@@ -277,7 +277,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
         </div>
       </div>
       <div class="grid two-col" style="margin-top:10px;">
-        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_risk">风险提示</h3><ul class="bullet-list"><li>公告预警：002008 大族激光 命中 [质押冻结]</li></ul></div>
+        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_risk">风险提示</h3><ul class="bullet-list"><li>数据包滞后（包日期 2026-12-17 &lt; 目标日 2026-12-18），盘面与形态仅供参考。</li><li>公告预警：002008 大族激光 命中 [质押冻结]</li></ul></div>
         <div class="sub-panel"><h3 class="subhead" data-i18n="sub_watch">次日观察点</h3><ul class="bullet-list"><li>观察次日上涨占比能否从 48.9% 修复、跌停家数（8 只）是否收敛；</li><li>跟踪昨日涨停溢价（+2.84%）与连板梯队（4 板）高度延续情况；</li><li>复盘多策略共识标的（600415 小商品城 等）次日开盘承接与换手。</li></ul></div>
       </div>
     </section>
@@ -308,7 +308,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
         <h2 data-i18n="sec_news">📰 市场热点与政策快讯</h2>
         <span class="badge">东方财富7x24 · 同花顺快讯</span>
       </div>
-      <ul class="bullet-list"><li><span class="badge">板块产业</span> <b>云天励飞与海光信息签署战略合作协议 共筑国产推理算力底座</b> <span class="dim small">东方财富7x24 12-17 16:33</span></li><li><span class="badge">市场要闻</span> <b>中粮科工：全资子公司收到首笔征收补偿款4000万元</b> <span class="dim small">东方财富7x24 12-17 16:33</span></li><li><span class="badge">市场要闻</span> <b>南航正式复航广州—济州直飞航线</b> <span class="dim small">东方财富7x24 12-17 16:29</span></li><li><span class="badge">市场要闻</span> <b>川发龙蟒：目前不存在收购国拓矿业剩余股权相关计划或安排</b> <span class="dim small">东方财富7x24 12-17 16:29</span></li><li><span class="badge">市场要闻</span> <b>华秦科技：签订1.56亿元航空发动机用特种功能材料销售合同</b> <span class="dim small">东方财富7x24 12-17 16:29</span></li><li><span class="badge">市场要闻</span> <b>二六三今日涨10.04% 1家机构专用席位净买入6375.27万元</b> <span class="dim small">东方财富7x24 12-17 16:26</span></li></ul>
+      <ul class="bullet-list"><li><span class="badge">海外市场</span> <b>英伟达日内涨幅扩大至10%</b> <span class="dim small">东方财富7x24 12-18 00:25</span></li><li><span class="badge">市场要闻</span> <b>Stellantis否认增资传闻 称与供应商付款谈判属常规活动</b> <span class="dim small">东方财富7x24 12-18 00:17</span></li><li><span class="badge">板块产业</span> <b>美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目</b> <span class="dim small">东方财富7x24 12-17 23:56</span></li><li><span class="badge">市场要闻</span> <b>卢特尼克称此前不知道特朗普买卖英伟达股票</b> <span class="dim small">东方财富7x24 12-17 23:45</span></li><li><span class="badge">海外市场</span> <b>美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%</b> <span class="dim small">东方财富7x24 12-17 23:08</span></li><li><span class="badge">市场要闻</span> <b>Moderna涨幅收窄至10% 该公司在盘前交易时段一度大涨40%</b> <span class="dim small">东方财富7x24 12-17 22:43</span></li></ul>
     </section>
     
   
@@ -331,7 +331,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
         <div class="sub-panel"><h3 class="subhead" data-i18n="sub_res">策略 × 形态共振观察</h3><ul class="bullet-list"><li><b>600335 国机汽车</b> · <span data-i18n="res_strat">策略</span>[<span data-strategy="volume_breakout">放量突破</span>] × <span data-i18n="res_pat">形态</span>[<span data-pattern="箱体突破">箱体突破</span>]</li><li><b>600930 华电新能</b> · <span data-i18n="res_strat">策略</span>[<span data-strategy="low_volatility_quality">低波质量</span>] × <span data-i18n="res_pat">形态</span>[<span data-pattern="20日线低波缩量回踩">20日线低波缩量回踩</span>]</li><li><b>601888 中国中免</b> · <span data-i18n="res_strat">策略</span>[<span data-strategy="quality_value">稳健价值</span>] × <span data-i18n="res_pat">形态</span>[<span data-pattern="20日线低波缩量回踩">20日线低波缩量回踩</span>]</li></ul></div>
       </div>
       
-      
+      <div style="margin-top:14px;"><h3 class="subhead" data-i18n="case_section_title">历史同日配对 · AI 个股级案例复盘</h3><div class="grid"><div class="card"><div class="card-top"><h3><span data-strategy="balanced_alpha">均衡多因子</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_adds">AI 独选高光：</b>2026-12-10 鹏辉能源(300438) <span class="up">+3.44%</span>；2026-12-10 锡业股份(000960) <span class="up">+3.05%</span>；2026-12-10 海澜之家(600398) <span class="up">+0.46%</span></li><li><b data-i18n="case_avoids">AI 避坑剔除：</b>2026-12-10 力源信息(300184) <span class="down">-1.56%</span></li><li><b data-i18n="case_misses">AI 错杀遗憾：</b>2026-12-10 旭升集团(603305) <span class="up">+6.59%</span>；2026-12-10 湖南黄金(002155) <span class="up">+5.03%</span></li></ul></div><div class="card"><div class="card-top"><h3><span data-strategy="blue_chip_income">蓝筹收益质量</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_avoids">AI 避坑剔除：</b>2026-12-10 中远海控(601919) <span class="down">-2.55%</span></li></ul></div><div class="card"><div class="card-top"><h3><span data-strategy="capital_heat">资金热度</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_adds">AI 独选高光：</b>2026-12-10 九号公司(689009) <span class="up">+5.51%</span></li><li><b data-i18n="case_misses">AI 错杀遗憾：</b>2026-12-10 精测电子(300567) <span class="up">+8.41%</span>；2026-12-10 屹唐股份(688729) <span class="up">+4.03%</span></li></ul></div><div class="card"><div class="card-top"><h3><span data-strategy="dual_low">双低选股</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_avoids">AI 避坑剔除：</b>2026-12-10 贵阳银行(601997) <span class="down">-0.75%</span></li></ul></div><div class="card"><div class="card-top"><h3><span data-strategy="low_volatility_quality">低波质量</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_adds">AI 独选高光：</b>2026-12-10 申能股份(600642) <span class="up">+1.23%</span>；2026-12-10 江苏金租(600901) <span class="up">+0.86%</span></li><li><b data-i18n="case_avoids">AI 避坑剔除：</b>2026-12-10 海油发展(600968) <span class="down">-3.47%</span>；2026-12-10 华电新能(600930) <span class="down">-0.89%</span></li><li><b data-i18n="case_misses">AI 错杀遗憾：</b>2026-12-10 海澜之家(600398) <span class="up">+0.46%</span></li></ul></div><div class="card"><div class="card-top"><h3><span data-strategy="momentum_quality">趋势质量</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_adds">AI 独选高光：</b>2026-12-10 国茂股份(603915) <span class="up">+17.51%</span></li><li><b data-i18n="case_avoids">AI 避坑剔除：</b>2026-12-10 山西汾酒(600809) <span class="down">-4.52%</span></li><li><b data-i18n="case_misses">AI 错杀遗憾：</b>2026-12-10 石头科技(688169) <span class="up">+8.40%</span></li></ul></div><div class="card"><div class="card-top"><h3><span data-strategy="oversold_reversal">超跌反转</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_adds">AI 独选高光：</b>2026-12-10 立讯精密(002475) <span class="up">+8.96%</span>；2026-12-10 药明康德(603259) <span class="up">+1.95%</span></li><li><b data-i18n="case_avoids">AI 避坑剔除：</b>2026-12-10 江南化工(002226) <span class="down">-5.68%</span>；2026-12-10 浙江东方(600120) <span class="down">-3.22%</span></li><li><b data-i18n="case_misses">AI 错杀遗憾：</b>2026-12-10 模塑科技(000700) <span class="up">+15.29%</span></li></ul></div><div class="card"><div class="card-top"><h3><span data-strategy="quality_value">稳健价值</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_adds">AI 独选高光：</b>2026-12-10 中远海特(600428) <span class="up">+0.68%</span>；2026-12-10 华润三九(000999) <span class="up">+0.67%</span></li><li><b data-i18n="case_avoids">AI 避坑剔除：</b>2026-12-10 今世缘(603369) <span class="down">-6.76%</span>；2026-12-10 TCL科技(000100) <span class="down">-2.48%</span></li></ul></div><div class="card"><div class="card-top"><h3><span data-strategy="shrink_pullback">缩量回踩</span><span class="badge ai" data-i18n="case_badge">T+5 实盘案例</span></h3></div><ul class="bullet-list" style="padding:10px 14px 12px 28px;margin:0;"><li><b data-i18n="case_adds">AI 独选高光：</b>2026-12-10 益丰药房(603939) <span class="up">+0.70%</span></li><li><b data-i18n="case_avoids">AI 避坑剔除：</b>2026-12-10 济川药业(600566) <span class="down">-2.54%</span></li></ul></div></div></div>
     </section>
     
   
@@ -347,7 +347,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
       <p class="dim small" style="margin:10px 0 0;" data-i18n="pat_wf_boundary_note_stats" data-i18n-vars="{&quot;mid&quot;: &quot;2026-07-23&quot;, &quot;n&quot;: 501}">注：Walk-Forward H1 严格按实际退出日 &lt; 2026-07-23 截断（累计剔除 501 条跨界信号），避免 H2 价格区间泄漏进逆风判定。</p>
     </section>
     
-  <footer><span data-i18n="disclaimer">仅供量化研究与复盘观察，不构成投资建议。</span> · <span data-i18n="footer_tag">量化形态观测与回测基准</span> · <a href="https://github.com/ZhuLinsen/alphasift?utm_source=daily_report_footer" data-i18n="footer_repo">GitHub 开源仓库</a> · <a href="https://github.com/ZhuLinsen/alphasift/discussions?utm_source=daily_report_footer" data-i18n="footer_discuss">策略讨论与反馈</a> · Generated 2026-12-17T08:38:29.769861+00:00</footer>
+  <footer><span data-i18n="disclaimer">仅供量化研究与复盘观察，不构成投资建议。</span> · <span data-i18n="footer_tag">量化形态观测与回测基准</span> · <a href="https://github.com/ZhuLinsen/alphasift?utm_source=daily_report_footer" data-i18n="footer_repo">GitHub 开源仓库</a> · <a href="https://github.com/ZhuLinsen/alphasift/discussions?utm_source=daily_report_footer" data-i18n="footer_discuss">策略讨论与反馈</a> · Generated 2026-12-17T16:48:19.853824+00:00</footer>
 </main>
 <script>
 (function () {

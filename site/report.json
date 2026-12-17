@@ -3,12 +3,12 @@
   "object": "DailyReport",
   "trade_date": "2026-12-17",
   "pack_trade_date": "2026-12-17",
-  "expected_trade_date": "2026-12-17",
-  "pack_is_stale": false,
-  "stale_reason": null,
+  "expected_trade_date": "2026-12-18",
+  "pack_is_stale": true,
+  "stale_reason": "pack_trade_date=2026-12-17 < expected_trade_date=2026-12-18",
   "detail_url": "https://dkzqpqyy.github.io/alphasift/",
   "market": "cn",
-  "generated_at": "2026-12-17T08:38:29.769861+00:00",
+  "generated_at": "2026-12-17T16:48:19.853824+00:00",
   "usage_policy": "cn_only_regime_slice_only",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
@@ -24,7 +24,68 @@
     "us_momentum_quality": "US Momentum Quality",
     "volume_breakout": "放量突破"
   },
-  "strategy_track_stats": {},
+  "strategy_track_stats": {
+    "balanced_alpha": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": 3.22,
+      "t5_beat_rate_pct": 80.0
+    },
+    "blue_chip_income": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": -1.44,
+      "t5_beat_rate_pct": 0.0
+    },
+    "capital_heat": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": 4.17,
+      "t5_beat_rate_pct": 60.0
+    },
+    "dual_low": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": 3.02,
+      "t5_beat_rate_pct": 80.0
+    },
+    "low_volatility_quality": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": -2.63,
+      "t5_beat_rate_pct": 20.0
+    },
+    "momentum_quality": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": -0.33,
+      "t5_beat_rate_pct": 40.0
+    },
+    "oversold_reversal": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": 2.29,
+      "t5_beat_rate_pct": 40.0
+    },
+    "quality_value": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": -1.8,
+      "t5_beat_rate_pct": 40.0
+    },
+    "shrink_pullback": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": -1.63,
+      "t5_beat_rate_pct": 20.0
+    },
+    "volume_breakout": {
+      "track": "rules",
+      "t5_matched": 5,
+      "t5_avg_excess_pct": -3.4,
+      "t5_beat_rate_pct": 0.0
+    }
+  },
   "market_regime": {
     "trade_date": "2026-12-17",
     "traded_count": 5577,
@@ -7506,44 +7567,44 @@
   "market_news": {
     "items": [
       {
-        "title": "云天励飞与海光信息签署战略合作协议 共筑国产推理算力底座",
-        "summary": "【云天励飞与海光信息签署战略合作协议 共筑国产推理算力底座】据云天励飞消息，公司与海光信息在北京签署战略合作协议。双方将以云天励飞自研AI推理芯片与海光CPU的适配为起点，围绕系统互连、整机优化和行业应用验证开展合作，共同打造可规模化部署的国产推理算力解决方案。",
-        "published_at": "12-17 16:33",
+        "title": "英伟达日内涨幅扩大至10%",
+        "summary": "【英伟达日内涨幅扩大至10%】英伟达日内涨幅扩大至10%，报135.74美元/股，总市值3.26万亿美元。消息面上，“大空头”伯里发帖称已平仓了其持有的英伟达看跌期权，并转而建立看涨头寸，买入期限较长的虚值看涨期权。",
+        "published_at": "12-18 00:25",
+        "source": "东方财富7x24",
+        "category": "海外市场"
+      },
+      {
+        "title": "Stellantis否认增资传闻 称与供应商付款谈判属常规活动",
+        "summary": "Stellantis否认增资传闻，称与供应商付款谈判属常规活动。",
+        "published_at": "12-18 00:17",
+        "source": "东方财富7x24",
+        "category": "市场要闻"
+      },
+      {
+        "title": "美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目",
+        "summary": "美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目。",
+        "published_at": "12-17 23:56",
         "source": "东方财富7x24",
         "category": "板块产业"
       },
       {
-        "title": "中粮科工：全资子公司收到首笔征收补偿款4000万元",
-        "summary": "【中粮科工：全资子公司收到首笔征收补偿款4000万元】中粮科工(301058)12月17日公告，公司全资子公司武汉科研此前与武汉市洪山区政府签署《国有土地上房屋征收补偿安置协议书》，此次征收预计可获补偿及其它补助费用约2.07亿元。12月16日，武汉科研收到政府拨付的首笔征收补…",
-        "published_at": "12-17 16:33",
+        "title": "卢特尼克称此前不知道特朗普买卖英伟达股票",
+        "summary": "卢特尼克称此前不知道特朗普买卖英伟达股票。",
+        "published_at": "12-17 23:45",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "南航正式复航广州—济州直飞航线",
-        "summary": "【南航正式复航广州—济州直飞航线】12月17日，南航CZ8125航班从广州飞往韩国济州，标志着南航广州—济州直飞航线正式复航，将进一步满足旅客赴韩旅游及商务出行需求，持续完善国际航线网络布局。",
-        "published_at": "12-17 16:29",
+        "title": "美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%",
+        "summary": "【美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%】美股涨幅扩大，科技股全线上涨，芯片股涨幅扩大，费城半导体指数涨6%，ARM涨超10%，英伟达涨超8%，AMD、英特尔、拉姆研究涨超7%，博通涨超5%；存储板块方面，希捷科技涨超8%，西部数据涨超7%，海力士、闪迪涨超3%…",
+        "published_at": "12-17 23:08",
         "source": "东方财富7x24",
-        "category": "市场要闻"
+        "category": "海外市场"
       },
       {
-        "title": "川发龙蟒：目前不存在收购国拓矿业剩余股权相关计划或安排",
-        "summary": "【川发龙蟒：目前不存在收购国拓矿业剩余股权相关计划或安排】川发龙蟒12月17日在互动平台表示，公司当前持有四川国拓矿业投资有限公司（简称“国拓矿业”）51%股权，目前公司不存在收购国拓矿业剩余股权的相关计划或安排。",
-        "published_at": "12-17 16:29",
-        "source": "东方财富7x24",
-        "category": "市场要闻"
-      },
-      {
-        "title": "华秦科技：签订1.56亿元航空发动机用特种功能材料销售合同",
-        "summary": "【华秦科技：签订1.56亿元航空发动机用特种功能材料销售合同】华秦科技(688281.SH)公告称，公司近日与某客户签订日常经营销售合同，合同金额合计为1.56亿元(含税)，合同标的为航空发动机用特种功能材料产品。合同有效期至2028年5月24日。本次交易属于公司日常经营销售合…",
-        "published_at": "12-17 16:29",
-        "source": "东方财富7x24",
-        "category": "市场要闻"
-      },
-      {
-        "title": "二六三今日涨10.04% 1家机构专用席位净买入6375.27万元",
-        "summary": "【二六三今日涨10.04% 1家机构专用席位净买入6375.27万元】二六三今日涨10.04%，成交额28.89亿元，换手率29.31%，盘后龙虎榜数据显示，深股通专用席位买入6983.02万元并卖出4579.12万元，1家机构专用席位净买入6375.27万元。",
-        "published_at": "12-17 16:26",
+        "title": "Moderna涨幅收窄至10% 该公司在盘前交易时段一度大涨40%",
+        "summary": "Moderna涨幅收窄至10%，该公司在盘前交易时段一度大涨40%。",
+        "published_at": "12-17 22:43",
         "source": "东方财富7x24",
         "category": "市场要闻"
       }
@@ -7607,6 +7668,7 @@
     "errors": []
   },
   "degradation": [
+    "Stale pack: pack_trade_date=2026-12-17 < expected_trade_date=2026-12-18",
     "AI brief fallback: llm_error:LLMClientError:LLM HTTP 402 Payment Required: Insufficient Balance (request_id: ***)"
   ],
   "non_goals": [
@@ -7898,10 +7960,11 @@
   "ai_brief": {
     "mode": "rule_fallback",
     "model": null,
-    "headline": "盘面处于分歧阶段，上涨 48.9%（中位数 +0.00%），涨跌停 48/8（封板率 61.5%），公告排雷命中 1 只预警",
+    "headline": "【旧包降级】盘面处于分歧阶段，上涨 48.9%（中位数 +0.00%），涨跌停 48/8（封板率 61.5%），公告排雷命中 1 只预警",
     "regime_interpretation": "2026-12-17 全市场情绪处于「分歧」阶段：全市场上涨占比 48.9%、中位数 +0.00%，成交额 13604亿；非 ST 涨停 48 只 / 跌停 8 只，首板封板率 61.5%，连板最高 4 板，昨涨停今日均表现 +2.84%。",
     "consensus_and_ai_edge": "多策略共振标的前列：600415小商品城(2策略)、600398海澜之家(2策略)、000100TCL科技(2策略)；行业主要集中在 汽车(10.0%)、银行(6.0%)、电子元件(6.0%)；当前已追踪 10 组 CN 规则 vs AI 同日配对样本。",
     "risk_warnings": [
+      "数据包滞后（包日期 2026-12-17 < 目标日 2026-12-18），盘面与形态仅供参考。",
       "公告预警：002008 大族激光 命中 [质押冻结]"
     ],
     "watch_points": [
@@ -7912,6 +7975,6 @@
     "disclaimer": "仅供量化研究与复盘观察，不构成投资建议。",
     "fallback_reason": "llm_error:LLMClientError:LLM HTTP 402 Payment Required: Insufficient Balance (request_id: ***)"
   },
-  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-17)**\n> 盘面 **分歧**｜上涨 48.9% · 中位 +0.00%｜涨跌停 48/8（封板 61.5%）｜最高 4板 · 昨涨停 +2.84% · 成交 13,604亿\n**⚠️ 公告排雷预警（20检/1中）**\n- 002008 大族激光 [12-17·质押冻结]: 关于控股股东部分股份解除质押及质押的公告\n**策略概览**：规则 10 组共 50 只候选\n**多策略共识(3)**：600415 小商品城(2策略)、600398 海澜之家(2策略)、000100 TCL科技(2策略)\n**盘后摘要**：盘面处于分歧阶段，上涨 48.9%（中位数 +0.00%），涨跌停 48/8（封板率 61.5%），公告排雷命中 1 只预警\n**形态雷达**：红三兵(4只·观察期·联合OOS+0.74%：光库科技、长盈通)；仙人指路确认(1只·观察期·联合OOS+0.23%：丰茂股份)；20日线低波缩量回踩(26只·观察期·逆风：贵州茅台、伊利股份)\n**盘后要闻**：云天励飞与海光信息签署战略合作协议 共筑国产推理算力底座\n🔗 完整候选、AI归因与K线详情：https://dkzqpqyy.github.io/alphasift/\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 571
+  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-17)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-17 落后于目标交易日 2026-12-18，仅供参考\n> 盘面 **分歧**｜上涨 48.9% · 中位 +0.00%｜涨跌停 48/8（封板 61.5%）｜最高 4板 · 昨涨停 +2.84% · 成交 13,604亿\n**⚠️ 公告排雷预警（20检/1中）**\n- 002008 大族激光 [12-17·质押冻结]: 关于控股股东部分股份解除质押及质押的公告\n**策略概览**：规则 10 组共 50 只候选\n**多策略共识(3)**：600415 小商品城(2策略)、600398 海澜之家(2策略)、000100 TCL科技(2策略)\n**盘后摘要**：【旧包降级】盘面处于分歧阶段，上涨 48.9%（中位数 +0.00%），涨跌停 48/8（封板率 61.5%），公告排雷命中 1 只预警\n**形态雷达**：红三兵(4只·观察期·联合OOS+0.74%：光库科技、长盈通)；仙人指路确认(1只·观察期·联合OOS+0.23%：丰茂股份)；20日线低波缩量回踩(26只·观察期·逆风：贵州茅台、伊利股份)\n**盘后要闻**：英伟达日内涨幅扩大至10%\n🔗 完整候选、AI归因与K线详情：https://dkzqpqyy.github.io/alphasift/\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 618
 }
