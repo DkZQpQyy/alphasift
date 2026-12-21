@@ -3,12 +3,12 @@
   "object": "DailyReport",
   "trade_date": "2026-12-21",
   "pack_trade_date": "2026-12-21",
-  "expected_trade_date": "2026-12-21",
-  "pack_is_stale": false,
-  "stale_reason": null,
+  "expected_trade_date": "2026-12-22",
+  "pack_is_stale": true,
+  "stale_reason": "pack_trade_date=2026-12-21 < expected_trade_date=2026-12-22",
   "detail_url": "https://dkzqpqyy.github.io/alphasift/",
   "market": "cn",
-  "generated_at": "2026-12-21T08:41:12.660063+00:00",
+  "generated_at": "2026-12-21T19:54:54.619587+00:00",
   "usage_policy": "cn_only_regime_slice_only",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
@@ -27,63 +27,63 @@
   "strategy_track_stats": {
     "balanced_alpha": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 2.33,
-      "t5_beat_rate_pct": 60.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 2.97,
+      "t5_beat_rate_pct": 66.7
     },
     "blue_chip_income": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -0.62,
-      "t5_beat_rate_pct": 30.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -0.87,
+      "t5_beat_rate_pct": 26.7
     },
     "capital_heat": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 2.19,
-      "t5_beat_rate_pct": 60.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 0.28,
+      "t5_beat_rate_pct": 40.0
     },
     "dual_low": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 2.18,
-      "t5_beat_rate_pct": 90.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 1.35,
+      "t5_beat_rate_pct": 73.3
     },
     "low_volatility_quality": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -1.81,
-      "t5_beat_rate_pct": 30.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -2.57,
+      "t5_beat_rate_pct": 20.0
     },
     "momentum_quality": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 0.41,
-      "t5_beat_rate_pct": 50.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 0.36,
+      "t5_beat_rate_pct": 40.0
     },
     "oversold_reversal": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 1.51,
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 1.31,
       "t5_beat_rate_pct": 40.0
     },
     "quality_value": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 0.34,
-      "t5_beat_rate_pct": 50.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 0.35,
+      "t5_beat_rate_pct": 46.7
     },
     "shrink_pullback": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -0.6,
-      "t5_beat_rate_pct": 40.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -1.85,
+      "t5_beat_rate_pct": 26.7
     },
     "volume_breakout": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -3.12,
-      "t5_beat_rate_pct": 0.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -2.59,
+      "t5_beat_rate_pct": 6.7
     }
   },
   "market_regime": {
@@ -10071,55 +10071,312 @@
   "announcement_risks": {
     "checked_count": 20,
     "flagged_count": 0,
-    "by_code": {},
+    "by_code": {
+      "601939": {
+        "code": "601939",
+        "name": "建设银行",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-18 建设银行境内优先股股息派发实施公告 | 2026-12-16 建设银行关于境内2021年二级资本债券（第三期）（品种一）赎回完成的公告 | 2026-12-12 建设银行关于赎回境外二级资本债券的公告",
+        "matched_announcement": "建设银行境内优先股股息派发实施公告",
+        "announcement_date": "2026-12-18",
+        "days_ago": 3,
+        "recency": "recent",
+        "consensus_count": 2
+      },
+      "601717": {
+        "code": "601717",
+        "name": "中创智领",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-19 中创智领（郑州）工业技术集团股份有限公司向不特定对象发行A股可转换公司债券发行提示性公告 | 2026-12-17 中创智领（郑州）工业技术集团股份有限公司向不特定对象发行A股可转换公司债券信用评级报告 | 2026-12-17 中创智领（郑州）工业技术集团股份有限公司向不特定对象发行A股可转换公司债券募集说明书（摘要）",
+        "matched_announcement": "中创智领（郑州）工业技术集团股份有限公司向不特定对象发行A股可转换公司债券发行提示性公告",
+        "announcement_date": "2026-12-19",
+        "days_ago": 2,
+        "recency": "recent",
+        "consensus_count": 2
+      },
+      "603127": {
+        "code": "603127",
+        "name": "昭衍新药",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-03 H股公告：11月月报表",
+        "matched_announcement": "H股公告：11月月报表",
+        "announcement_date": "2026-12-03",
+        "days_ago": 18,
+        "recency": "mid",
+        "consensus_count": 2
+      },
+      "600398": {
+        "code": "600398",
+        "name": "海澜之家",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "股权激励"
+        ],
+        "announcement_summary": "2026-12-15 海澜之家集团股份有限公司关于第一期员工持股计划股票出售完毕暨终止的公告 | 2026-12-01 海澜之家集团股份有限公司环境、社会及管治管理制度（草案）（H股发行上市后适用） | 2026-12-01 海澜之家集团股份有限公司2027年度“提质增效重回报”2.0行动方案",
+        "matched_announcement": "海澜之家集团股份有限公司关于第一期员工持股计划股票出售完毕暨终止的公告",
+        "announcement_date": "2026-12-15",
+        "days_ago": 6,
+        "recency": "recent",
+        "consensus_count": 2
+      },
+      "603345": {
+        "code": "603345",
+        "name": "安井食品",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-15 安井食品2027年度“提质增效重回报”2.0行动方案公告 | 2026-12-15 安井食品第六届董事会第六次会议决议公告 | 2026-12-15 Anjoy Foods Group Co., Ltd. 2027 Corporate Value and Return Enhancement Action Plan 2.0",
+        "matched_announcement": "安井食品2027年度“提质增效重回报”2.0行动方案公告",
+        "announcement_date": "2026-12-15",
+        "days_ago": 6,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "688169": {
+        "code": "688169",
+        "name": "石头科技",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩"
+        ],
+        "announcement_summary": "2026-12-18 北京石头世纪科技股份有限公司2026年第二次临时股东会决议公告 | 2026-12-18 北京市通商律师事务所关于北京石头世纪科技股份有限公司2026年第二次临时股东会的法律意见书 | 2026-12-15 北京石头世纪科技股份有限公司关于召开2026年第三季度业绩说明会的公告",
+        "matched_announcement": "北京石头世纪科技股份有限公司2026年第二次临时股东会决议公告",
+        "announcement_date": "2026-12-18",
+        "days_ago": 3,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "600353": {
+        "code": "600353",
+        "name": "旭光电子",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩"
+        ],
+        "announcement_summary": "2026-12-03 旭光电子关于控股子公司成都旭瓷新材料有限公司定向减资的公告 | 2026-11-25 旭光电子关于变更保荐代表人的公告 | 2026-11-25 旭光电子关于召开2026年第三季度业绩说明会的公告",
+        "matched_announcement": "旭光电子关于控股子公司成都旭瓷新材料有限公司定向减资的公告",
+        "announcement_date": "2026-12-03",
+        "days_ago": 18,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "300759": {
+        "code": "300759",
+        "name": "康龙化成",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-10 00:00:00 《董事会薪酬与考核委员会工作细则》（2026年12月） | 2026-12-10 00:00:00 《董事会提名委员会工作细则》（2026年12月） | 2026-12-10 00:00:00 《独立非执行董事工作制度》（2026年12月）",
+        "matched_announcement": "《董事会薪酬与考核委员会工作细则》（2026年12月）",
+        "announcement_date": "2026-12-10",
+        "days_ago": 11,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "600660": {
+        "code": "600660",
+        "name": "福耀玻璃",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-16 福耀玻璃H股公告 | 2026-12-16 福耀玻璃2027年第一次临时股东会会议资料",
+        "matched_announcement": "福耀玻璃H股公告",
+        "announcement_date": "2026-12-16",
+        "days_ago": 5,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "601021": {
+        "code": "601021",
+        "name": "春秋航空",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩",
+          "股权激励"
+        ],
+        "announcement_summary": "2026-12-16 春秋航空2026年11月份主要运营数据公告 | 2026-12-01 春秋航空2026年员工持股计划实施进展公告 | 2026-11-20 春秋航空关于召开2026年第三季度业绩说明会的公告",
+        "matched_announcement": "春秋航空2026年11月份主要运营数据公告",
+        "announcement_date": "2026-12-16",
+        "days_ago": 5,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "002315": {
+        "code": "002315",
+        "name": "焦点科技",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-11-10 国浩律师（南京）事务所关于焦点科技股份有限公司2026年第二次临时股东会之法律意见书 | 2026-11-10 2026年第二次临时股东会决议公告",
+        "matched_announcement": "国浩律师（南京）事务所关于焦点科技股份有限公司2026年第二次临时股东会之法律意见书",
+        "announcement_date": "2026-11-10",
+        "days_ago": 41,
+        "recency": "old",
+        "consensus_count": 1
+      },
+      "600863": {
+        "code": "600863",
+        "name": "华能蒙电",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩",
+          "回购增持"
+        ],
+        "announcement_summary": "2026-12-16 内蒙古蒙电华能热电股份有限公司关于回购并注销业绩补偿股份实施结果暨股份变动的公告 | 2026-11-14 内蒙古蒙电华能热电股份有限公司关于百瑞信托有限责任公司2026年度第一期华能蒙电定向资产支持票据信托（类REITs）成立的公告 | 2026-11-14 内蒙古蒙电华能热电股份有限公司关于变更签字注册会计师的公告",
+        "matched_announcement": "内蒙古蒙电华能热电股份有限公司关于回购并注销业绩补偿股份实施结果暨股份变动的公告",
+        "announcement_date": "2026-12-16",
+        "days_ago": 5,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "600258": {
+        "code": "600258",
+        "name": "首旅酒店",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-15 北京首旅酒店（集团）股份有限公司2026年第五次临时股东会会议文件 | 2026-12-08 《北京首旅酒店（集团）股份有限公司关联交易管理办法》 | 2026-12-08 北京首旅酒店（集团）股份有限公司关于修订《公司投资理财管理办法》的公告",
+        "matched_announcement": "北京首旅酒店（集团）股份有限公司2026年第五次临时股东会会议文件",
+        "announcement_date": "2026-12-15",
+        "days_ago": 6,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "300358": {
+        "code": "300358",
+        "name": "楚天科技",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-11-20 16:21:25 2026年中期权益分派实施公告",
+        "matched_announcement": "2026年中期权益分派实施公告",
+        "announcement_date": "2026-11-20",
+        "days_ago": 31,
+        "recency": "old",
+        "consensus_count": 1
+      },
+      "300681": {
+        "code": "300681",
+        "name": "英搏尔",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-12-01 17:10:11 关于回购公司股份的进展公告 | 2026-11-26 18:12:27 关于拟以竞价方式参与增资项目暨对外投资的公告 | 2026-11-26 18:12:10 第四届董事会第二十一次会议决议公告",
+        "matched_announcement": "关于回购公司股份的进展公告",
+        "announcement_date": "2026-12-01",
+        "days_ago": 20,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "600933": {
+        "code": "600933",
+        "name": "爱柯迪",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-18 关于部分募集资金专户销户的公告 | 2026-12-12 爱柯迪股票交易异常波动公告 | 2026-12-09 关于公司完成工商变更登记的公告",
+        "matched_announcement": "关于部分募集资金专户销户的公告",
+        "announcement_date": "2026-12-18",
+        "days_ago": 3,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "600256": {
+        "code": "600256",
+        "name": "广汇能源",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-18 广汇能源股份有限公司2026年第四次临时股东会会议材料 | 2026-12-18 广汇能源股份有限公司2026年前三季度权益分派实施公告 | 2026-12-12 广汇能源股份有限公司关于召开2026年第四次临时股东会的通知",
+        "matched_announcement": "广汇能源股份有限公司2026年第四次临时股东会会议材料",
+        "announcement_date": "2026-12-18",
+        "days_ago": 3,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "000001": {
+        "code": "000001",
+        "name": "平安银行",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-15 投资者活动关系记录表 | 2026-11-18 关于2026年二级资本债券（债券通）发行完毕的公告",
+        "matched_announcement": "投资者活动关系记录表",
+        "announcement_date": "2026-12-15",
+        "days_ago": 6,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "300454": {
+        "code": "300454",
+        "name": "深信服",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "股权激励"
+        ],
+        "announcement_summary": "2026-12-21 15:44:26 深信服科技股份有限公司2026年员工持股计划第一次持有人会议决议公告 | 2026-11-23 15:44:10 深信服科技股份有限公司关于参与设立的投资基金完成变更有限合伙人及工商变更登记的进展公告",
+        "matched_announcement": "深信服科技股份有限公司2026年员工持股计划第一次持有人会议决议公告",
+        "announcement_date": "2026-12-21",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "601577": {
+        "code": "601577",
+        "name": "长沙银行",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩"
+        ],
+        "announcement_summary": "2026-11-25 长沙银行股份有限公司2026年第三季度业绩说明会预告公告",
+        "matched_announcement": "长沙银行股份有限公司2026年第三季度业绩说明会预告公告",
+        "announcement_date": "2026-11-25",
+        "days_ago": 26,
+        "recency": "old",
+        "consensus_count": 1
+      }
+    },
     "flagged_items": [],
-    "errors": [
-      "announcement screening skipped: announcement risk screening timed out after 25s"
-    ]
+    "errors": []
   },
   "market_news": {
     "items": [
       {
-        "title": "卓易信息：拟1亿元至1.5亿元回购公司股份",
-        "summary": "【卓易信息：拟1亿元至1.5亿元回购公司股份】卓易信息(688258.SH)公告称，公司拟以自有资金或自筹资金回购股份，回购资金总额不低于1亿元且不高于1.5亿元，回购价格不超过107元/股。",
-        "published_at": "12-21 16:38",
+        "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用",
+        "summary": "【Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用】一名加州男子在一项新的联邦诉讼中指控，MetaPlatforms公司的MuseAI助手未经许可，秘密访问了他的健康记录、金融账户以及Signal上的加密消息。大卫·拉米雷斯向美国加州北区联邦地区法…",
+        "published_at": "12-22 03:09",
         "source": "东方财富7x24",
-        "category": "公司动态"
+        "category": "板块产业"
       },
       {
-        "title": "中材科技：回购股份实施完毕 累计回购金额2亿元",
-        "summary": "【中材科技：回购股份实施完毕 累计回购金额2亿元】中材科技(002080.SZ)公告称，公司回购股份方案已实施完毕，累计回购股份608.69万股，占总股本0.3448%，成交总金额2亿元。回购股份将全部注销并减少注册资本。",
-        "published_at": "12-21 16:35",
-        "source": "东方财富7x24",
-        "category": "公司动态"
-      },
-      {
-        "title": "旺能环境：乌兹别克斯坦垃圾发电项目获浙江省发改委备案",
-        "summary": "【旺能环境：乌兹别克斯坦垃圾发电项目获浙江省发改委备案】旺能环境(002034.SZ)公告称，公司收到浙江省发改委出具的境外投资项目备案通知书，同意公司在乌兹别克斯坦布哈拉州新建1500吨/日生活垃圾焚烧发电项目予以备案。",
-        "published_at": "12-21 16:32",
-        "source": "东方财富7x24",
-        "category": "宏观政策"
-      },
-      {
-        "title": "ST百利：收到重整投资人1.3亿元现金赠与款",
-        "summary": "【ST百利：收到重整投资人1.3亿元现金赠与款】ST百利(603959.SH)公告称，截至2026年12月21日，已收到7家重整投资人《现金赠与协议》项下全部赠与款项，合计1.3亿元，已计入资本公积。公司目前仍处于庭外重组阶段，能否进入重整程序存在不确定性。",
-        "published_at": "12-21 16:31",
-        "source": "东方财富7x24",
-        "category": "公司动态"
-      },
-      {
-        "title": "ST龙元：筹划重大事项 公司股票22日继续停牌",
-        "summary": "【ST龙元：筹划重大事项 公司股票22日继续停牌】ST龙元(600491)12月21日公告，因接相关方通知，正在筹划涉及公司的重大事项，公司股票于12月21日开市起停牌，预计停牌时间不超过1个交易日。截至目前，上述事项仍处于筹划之中，公司股票将于12月22日开市起继续停牌，预计…",
-        "published_at": "12-21 16:29",
+        "title": "英伟达CEO黄仁勋告诉员工英伟达将加大技术保护力度",
+        "summary": "英伟达CEO黄仁勋告诉员工英伟达将加大技术保护力度。",
+        "published_at": "12-22 02:36",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "Strategy执行董事长发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇” 破解单把密钥需270年",
-        "summary": "【Strategy执行董事长发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇” 破解单把密钥需270年】Strategy执行董事长Saylor在社交平台X发表的长文《Satoshi's Armor and the Elliptic Horizon》中，Saylor给出了一…",
-        "published_at": "12-21 16:28",
+        "title": "触及面值退市红线 低价股掀起年末“自救潮”",
+        "summary": "【触及面值退市红线 低价股掀起年末“自救潮”】12月21日晚间，又一批“一元股”启动自救；而此前已推出增持、回购方案的部分公司，盘面已出现积极反应。",
+        "published_at": "12-22 02:29",
+        "source": "东方财富7x24",
+        "category": "公司动态"
+      },
+      {
+        "title": "迪士尼表示：《复仇者联盟》周末全球票房总计为9.772亿美元",
+        "summary": "迪士尼表示，《复仇者联盟》周末全球票房总计为9.772亿美元。",
+        "published_at": "12-22 02:08",
         "source": "东方财富7x24",
         "category": "海外市场"
+      },
+      {
+        "title": "Anthropic称：Claude正变得更强、更自主 Claude的自主性包括尚无法预见的情形",
+        "summary": "Anthropic称，Claude正变得更强、更自主，Claude的自主性包括尚无法预见的情形。",
+        "published_at": "12-22 02:02",
+        "source": "东方财富7x24",
+        "category": "市场要闻"
+      },
+      {
+        "title": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查",
+        "summary": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查。",
+        "published_at": "12-22 01:15",
+        "source": "东方财富7x24",
+        "category": "市场要闻"
       }
     ],
     "sources": [
@@ -10180,7 +10437,7 @@
     "errors": []
   },
   "degradation": [
-    "Announcement screening: announcement screening skipped: announcement risk screening timed out after 25s"
+    "Stale pack: pack_trade_date=2026-12-21 < expected_trade_date=2026-12-22"
   ],
   "non_goals": [
     "量化形态观测与回测基准，非投资建议。",
@@ -10555,24 +10812,24 @@
   "ai_brief": {
     "mode": "llm",
     "model": "deepseek-chat",
-    "headline": "主升格局下普涨扩散，涨停86家、封板率72%，但跨策略共识偏防守，红利与低估值占优。",
-    "regime_interpretation": "当日市场处于主升阶段，上涨家数占比84.56%，中位涨幅1.76%，非ST涨停86家、跌停9家，封板率72.27%，最高连板4板，前日涨停股平均收益3.01%，赚钱效应延续但高度有限。收益分布显示0%至3%区间3165家、3%至7%区间1278家，普涨结构明显，极端下跌（跌超7%）仅28家。全市场成交13684.63亿元，量能维持。快讯以公司回购、项目备案及ST股重整、停牌等个体事件为主，未见系统性催化，情绪更多由普涨扩散驱动。",
-    "consensus_and_ai_edge": "跨策略共识集中于建设银行、中创智领、昭衍新药、海澜之家，均获两个策略同时选中，但当日涨跌分化，昭衍新药涨7.66%，中创智领跌2.67%。行业集中度以汽车7席（11.5%）、半导体与银行各4席居前，银行在蓝筹收益质量与双低选股中占比高，防守属性突出。AI观察方面，均衡多因子与资金热度AI新增标的与规则池重叠度仅42.9%，蓝筹收益质量与双低选股重叠度100%；配对样本仅2天，尚不足以评估AI相对规则的稳定性，暂不宜据此下结论。",
+    "headline": "主升阶段普涨扩散，涨停封板率72%，但候选池量能偏弱，策略共识集中于银行、汽车与低估值防守方向。",
+    "regime_interpretation": "当日市场处于主升阶段，上涨家数占比84.56%，中位涨幅1.76%，非ST涨停86家、跌停9家，封板率72.27%，最高连板4板，前日涨停股平均收益3.01%，赚钱效应与情绪结构偏强。全市场成交额13684.63亿元，涨幅0至3%个股3165家，普涨特征明显。快讯层面，海外AI与科技监管、低价股面值退市自救等消息交织，但未形成单一强催化；候选池量比普遍偏低，显示指数普涨与个股量能分化并存。",
+    "consensus_and_ai_edge": "跨策略共识集中在建设银行、中创智领、昭衍新药、海澜之家，均获两项策略同时覆盖；行业上汽车7只、半导体4只、银行4只，银行与红利低波属性突出。AI与规则重合度在蓝筹收益质量、双低选股为100%，均衡多因子与资金热度为42.9%，AI新增安井食品、石头科技、旭光电子、康龙化成，剔除大族激光、大洋电机、昭衍新药、千里科技。配对样本仅3天，尚不足以判断AI超额稳定性，当前更多体现为防守排序与排雷约束。",
     "risk_warnings": [
-      "海澜之家存在分红争议、涨幅偏大与缩量信号，稳健价值与缩量回踩共振但量能配合不足。",
-      "中创智领估值偏高且可转债摊薄，当日下跌2.67%，超跌反转信号与基本面风险并存。",
-      "航天彩虹、深桑达A、英搏尔等出现日线质量或估值异常标记，需警惕信号质量。",
-      "AI与规则配对样本仅2天，AI相对优势尚不可验证，相关结论存在样本不足风险。"
+      "数据包标记为陈旧，盘后结论需结合最新交易日数据复核。",
+      "银行与红利方向策略集中度较高，存在行业同向波动与净息差、资产质量共同风险。",
+      "海澜之家、航天彩虹、英搏尔、中创智领、深桑达A等标的带有涨幅偏大、缩量、高换手、可转债摊薄或估值异常等风险标签。",
+      "AI与规则配对样本不足10天，历史超额表现不宜外推。"
     ],
     "watch_points": [
-      "次日涨停封板率与非ST涨停家数能否维持，观察连板高度是否突破4板。",
-      "上涨家数占比与中位涨幅是否延续，关注收益分布向3%以上区间迁移情况。",
-      "汽车、半导体、银行等集中行业资金流向与成交额变化。",
-      "跨策略共识标的次日表现分化，重点跟踪建设银行、昭衍新药量价配合。"
+      "次日上涨家数占比、涨停封板率与连板高度是否维持主升结构。",
+      "候选池量比与成交额能否改善，验证普涨是否向个股量能扩散。",
+      "银行、汽车、半导体等集中行业的相对强弱与资金延续性。",
+      "带风险标签个股的公告、估值与量价变化是否继续触发排雷约束。"
     ],
     "disclaimer": "仅供量化研究与复盘观察，不构成投资建议。",
     "fallback_reason": null
   },
-  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-21)**\n> 盘面 **主升**｜上涨 84.6% · 中位 +1.76%｜涨跌停 86/9（封板 72.3%）｜最高 4板 · 昨涨停 +3.01% · 成交 13,685亿\n**⚠️ 公告排雷**：抽检 20 只（降级：announcement screening skipped: announce）\n**策略与 [AI]**：规则 10 组(50只) / [AI] 10 组(50只)，AI调仓 +11/-11（全市场普涨但候选池量比均<2、主题热度仅50，偏防守均衡而非追高。）\n**多策略共识(4)**：601939 建设银行(2策略)、601717 中创智领(2策略)、603127 昭衍新药(2策略)、600398 海澜之家(2策略)\n**[AI] 简评**：主升格局下普涨扩散，涨停86家、封板率72%，但跨策略共识偏防守，红利与低估值占优。\n**形态雷达**：红三兵(1只·观察期·联合OOS+0.99%：桂林旅游)；底部倍量阳(36只·观察期·联合OOS+1.38%：蓝思科技、昆仑万维)；20日线低波缩量回踩(24只·观察期·逆风：贵州茅台、伊利股份)\n**盘后要闻**：卓易信息：拟1亿元至1.5亿元回购公司股份\n🔗 完整候选、AI归因与K线详情：https://dkzqpqyy.github.io/alphasift/\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 624
+  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-21)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-21 落后于目标交易日 2026-12-22，仅供参考\n> 盘面 **主升**｜上涨 84.6% · 中位 +1.76%｜涨跌停 86/9（封板 72.3%）｜最高 4板 · 昨涨停 +3.01% · 成交 13,685亿\n**✅ 公告排雷**：抽检 20 只暂未见减持/立案/监管等负面关键词\n**策略与 [AI]**：规则 10 组(50只) / [AI] 10 组(50只)，AI调仓 +11/-11（全市场普涨但候选池量比均<2、主题热度仅50，偏防守均衡而非追高。）\n**多策略共识(4)**：601939 建设银行(2策略)、601717 中创智领(2策略)、603127 昭衍新药(2策略)、600398 海澜之家(2策略)\n**[AI] 简评**：主升阶段普涨扩散，涨停封板率72%，但候选池量能偏弱，策略共识集中于银行、汽车与低估值防守方向。\n**形态雷达**：红三兵(1只·观察期·联合OOS+0.99%：桂林旅游)；底部倍量阳(36只·观察期·联合OOS+1.38%：蓝思科技、昆仑万维)；20日线低波缩量回踩(24只·观察期·逆风：贵州茅台、伊利股份)\n**盘后要闻**：Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用\n🔗 完整候选、AI归因与K线详情：https://dkzqpqyy.github.io/alphasift/\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 675
 }
