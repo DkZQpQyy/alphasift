@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "run_id": "ec8e78dc4796-ai",
+  "strategy": "low_volatility_quality",
+  "market": "cn",
+  "strategy_version": "1.2",
+  "strategy_category": "quality",
+  "created_at": "2026-12-22T08:39:28.560381+00:00",
+  "picks": 5,
+  "snapshot_count": 5576,
+  "after_filter_count": 82,
+  "snapshot_source": "em_datacenter",
+  "source_error_count": 0,
+  "source_errors": [],
+  "degradation_count": 3,
+  "degradation": [
+    "Candidate context collected rows=12",
+    "Candidate context row errors: 600930 announcement: Expecting value: line 1 column 1 (char 0) | fund_flow: provider cooldown active (skipped 11 candidates)",
+    "LLM context truncated: trimmed=candidate_collected_context"
+  ],
+  "llm_ranked": true,
+  "llm_coverage": 1.0,
+  "daily_enriched": true,
+  "daily_enrich_count": 355,
+  "daily_source_counts": {
+    "pack": 355
+  },
+  "daily_quality_flag_counts": {
+    "invalid_ohlc": 26
+  },
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/ec8e78dc4796-ai.json",
+  "report_path": "track/data/runs/ec8e78dc4796-ai.md"
+}
