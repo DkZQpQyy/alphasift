@@ -1,232 +1,150 @@
 {
   "session": "asia",
   "date": "2026-12-22",
-  "finished_at": "2026-12-22T08:41:34+00:00",
+  "finished_at": "2026-12-22T17:38:56+00:00",
   "entries": [
     {
       "market": "cn",
       "strategy": "balanced_alpha",
       "track": "rules",
-      "status": "ok",
-      "run_id": "8559d21c2e52",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "blue_chip_income",
       "track": "rules",
-      "status": "ok",
-      "run_id": "599291418d06",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "capital_heat",
       "track": "rules",
-      "status": "ok",
-      "run_id": "dd562915c68a",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "dual_low",
       "track": "rules",
-      "status": "ok",
-      "run_id": "9a0b6180e709",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "low_volatility_quality",
       "track": "rules",
-      "status": "ok",
-      "run_id": "7e03b34090c8",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.2
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "momentum_quality",
       "track": "rules",
-      "status": "ok",
-      "run_id": "d7ad3d72b39a",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.2
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "oversold_reversal",
       "track": "rules",
-      "status": "ok",
-      "run_id": "4b3781889021",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "quality_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "ff8c0ea543b4",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.2
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "shrink_pullback",
       "track": "rules",
-      "status": "ok",
-      "run_id": "3ce45065474a",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 0,
-      "seconds": 0.3
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
     },
     {
       "market": "cn",
       "strategy": "volume_breakout",
       "track": "rules",
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-22",
+      "seconds": 0.0
+    },
+    {
+      "market": "hk",
+      "strategy": "global_value",
+      "track": "rules",
       "status": "ok",
-      "run_id": "38fa766da35a",
+      "run_id": "6697100410d0",
       "picks": 5,
-      "snapshot_source": "em_datacenter",
+      "snapshot_source": "yahoo_screener",
       "degradation": 0,
-      "seconds": 0.2
+      "seconds": 0.0
+    },
+    {
+      "market": "jp",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "16671b175597",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "kr",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "d69f77827b9e",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "tw",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "e22caa1ad709",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "in",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "c23411a13df3",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
     }
   ],
   "effective_dates": {
-    "cn": "2026-12-22"
-  },
-  "ai_entries": [
-    {
-      "market": "cn",
-      "strategy": "balanced_alpha",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "1bbb6c987a81-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 34.2
-    },
-    {
-      "market": "cn",
-      "strategy": "blue_chip_income",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "ea461d00e8ff-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 28.4
-    },
-    {
-      "market": "cn",
-      "strategy": "capital_heat",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "e2c24c951092-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 22.8
-    },
-    {
-      "market": "cn",
-      "strategy": "dual_low",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "f2a9916c45f1-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 24.8
-    },
-    {
-      "market": "cn",
-      "strategy": "low_volatility_quality",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "ec8e78dc4796-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 32.0
-    },
-    {
-      "market": "cn",
-      "strategy": "momentum_quality",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "a3c23830e315-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 24.1
-    },
-    {
-      "market": "cn",
-      "strategy": "oversold_reversal",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "7358e62caf77-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 23.3
-    },
-    {
-      "market": "cn",
-      "strategy": "quality_value",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "d922ff40ace7-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 24.5
-    },
-    {
-      "market": "cn",
-      "strategy": "shrink_pullback",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "3ac663c078c3-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 26.5
-    },
-    {
-      "market": "cn",
-      "strategy": "volume_breakout",
-      "track": "ai",
-      "status": "ok",
-      "run_id": "9d09ddcc5ff5-ai",
-      "picks": 5,
-      "snapshot_source": "em_datacenter",
-      "degradation": 3,
-      "seconds": 24.5
-    }
-  ]
+    "cn": "2026-12-22",
+    "hk": "2026-12-22",
+    "jp": "2026-12-22",
+    "kr": "2026-12-22",
+    "tw": "2026-12-22",
+    "in": "2026-12-22"
+  }
 }
