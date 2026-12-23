@@ -270,7 +270,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
     <div class="meta-row">
       <span><span data-i18n="meta_tdate">交易日</span> <b>2026-12-23</b></span>
       <span>· <span data-i18n="meta_pdate">数据包</span> <code>2026-12-23</code></span>
-      <span class="badge ok" data-i18n="badge_sync">数据同步</span>
+      <span class="badge warn" data-i18n="badge_stale">旧包降级</span>
       <span>· <span data-i18n="meta_policy">口径：</span><code data-i18n="policy_cn_slice">仅A股 · 情绪仅切片观察</code></span>
     </div>
     <nav class="sec-pills no-print" aria-label="Section navigation">
@@ -283,25 +283,25 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
       <a class="sec-pill" href="#patterns" data-i18n="nav_patterns">形态雷达</a>
     </nav>
   </header>
-  
-  
+  <div class="stale-banner" data-i18n="stale_banner" data-i18n-vars="{&quot;pack&quot;: &quot;2026-12-23&quot;, &quot;exp&quot;: &quot;2026-12-24&quot;, &quot;reason&quot;: &quot;pack_trade_date=2026-12-23 &lt; expected_trade_date=2026-12-24&quot;}">⚠️ <b>旧包降级模式</b>：数据包日期 <code>2026-12-23</code> 落后于目标交易日 <code>2026-12-24</code>（pack_trade_date=2026-12-23 &lt; expected_trade_date=2026-12-24），数据仅供观察，已自动拦截未强制 IM 推送。</div>
+  <div class="notice"><span data-i18n="deg_prefix">降级说明：</span>Stale pack: pack_trade_date=2026-12-23 &lt; expected_trade_date=2026-12-24</div>
   
     <section class="panel brief-box" id="brief">
       <div class="sec-head"><h2 data-i18n="sec_brief">盘后要点综述</h2><span class="badge ai" data-i18n="brief_badge_llm" data-i18n-vars="{&quot;model&quot;: &quot;deepseek-flash&quot;}">AI 深度合成 · deepseek-flash</span></div>
-      <div class="brief-headline">市场进入冰点：上涨占比12.86%、中位跌2.43%，涨停32家对跌停22家，跨策略共识集中于煤炭、视听器材、港口航运等低估值大市值品种</div>
+      <div class="brief-headline">冰点普跌：上涨占比仅12.86%、中位-2.43%，仅32只非ST涨停对22只跌停，共识组合偏大市值低估值防御，数据包标记为滞后。</div>
       <div class="grid two-col">
         <div class="sub-panel">
           <h3 class="subhead" data-i18n="sub_regime">盘面宽度与情绪</h3>
-          <p class="prose">全市场上涨个股占比仅12.86%，涨跌中位数为-2.43%，跌幅超3%的个股合计2087只，赚钱效应显著收缩；涨停32家、跌停22家，封板率58.18%，最高连板5板，前一日涨停个股平均收益+1.83%，短线接力尚有余温但容量有限。总成交额13190.18亿元，量能未明显放大，属缩量普跌的冰点结构。快讯层面，永福股份中标国能丰城泉塘电站二期60MW农光互补EPC、盐田港2026年集装箱吞吐量突破1700万标箱等产业与航运信息偏正面，湖南海利终止收购丰乐农化51%股权、上港集团总裁辞职构成个体扰动。</p>
+          <p class="prose">盘面宽度处于冰点：上涨家数占比12.86%，中位数-2.43%，跌超3%者约2087只、涨超3%者仅151只，属于全面性回撤，而非结构性调整。情绪端非ST涨停32家、跌停22家，封板率58.18%，最高连板5板，前一日涨停股今日平均+1.83%，说明打板接力未崩塌但亏钱效应扩散。全市场成交额13190.18亿元，量能未显著放大，属缩量阴跌格局。同步快讯以公司层面事项为主（海外矿建中标、限售股解禁、高管离任、海外车企合并谈判传闻），缺乏直接的方向性催化；且本数据包标记为滞后批次，需以次日实盘数据校验。</p>
         </div>
         <div class="sub-panel">
           <h3 class="subhead" data-i18n="sub_consensus">策略共振与 AI 观察</h3>
-          <p class="prose">跨策略共识落在广汇能源、海信视像、中谷物流、爱柯迪、小商品城，均为大市值、估值偏低且同获价值与质量类策略选中的标的；行业集中度上银行与汽车各6席（各占9.7%）、港口航运5席（8.1%），防御色彩明显。AI与规则重合度分化：蓝筹收益质量完全一致，均衡多因子、双低选股约三分之二，资金热度仅25%，AI新增川能动力、章源钨业并剔除彤程新材、富乐德；配对样本仅3天，尚不足以判定AI超额稳定性。</p>
+          <p class="prose">双策略共识仅5只，均为大市值低估值主线：广汇能源（趋势质量+稳健价值，+3.47%）、海信视像（+3.2%）、中谷物流（-0.76%，可转债提交注册）、爱柯迪（-2.27%）、小商品城（+1.33%）。行业集中度指向银行与汽车各9.7%、港口航运8.1%，防御属性明显。模式共振仅出现实验性信号（川能动力、星德胜箱体突破；彤程新材底部倍量阳），暂无活跃形态。AI侧分歧较大：蓝筹收益质量重合度100%，资金热度仅25%并新增章源钨业、川能动力、巨人网络；但同日配对仅3天（&lt;10天门槛），AI与规则超额差被隐藏，AI增量有效性尚不能证伪。</p>
         </div>
       </div>
       <div class="grid two-col" style="margin-top:10px;">
-        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_risk">风险提示</h3><ul class="bullet-list"><li>广汇能源、振华重工、爱柯迪出现RSI超买、偏离均线过大或量能萎缩等短期技术性风险标记。</li><li>维科技术、上工申贝存在亏损与无效估值标记，分别伴随冲高回落、单日概念脉冲特征。</li><li>资金热度候选普遍处于资金流冷却状态，半导体材料链条席位集中，主题退潮易同步回撤。</li><li>银行与红利类策略样本集中度偏高，存在拥挤交易与板块同涨同跌的回撤风险。</li></ul></div>
-        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_watch">次日观察点</h3><ul class="bullet-list"><li>次日涨停、跌停家数与封板率能否维持在58%以上，判断情绪是否仍在冰点区间。</li><li>上涨个股占比能否回升至30%以上、涨跌中位数是否收窄至-1%以内。</li><li>总成交额相对13190.18亿元是否放大，以及银行、红利等防御方向资金延续性。</li><li>广汇能源、爱柯迪等共识标的超买信号是否消化，缩量回踩结构能否维持。</li></ul></div>
+        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_risk">风险提示</h3><ul class="bullet-list"><li>本数据包被标记为滞后（pack_is_stale），盘面与个股催化均以12-23收盘为基准，时效与价格可能已变化</li><li>行业层面银行、汽车各占9.7%，防御资金抱团银行红利存在拥挤回撤与净息差、资产质量共同暴露</li><li>风险标记提示多项中等风险：广汇能源RSI超买、偏离均线过大、波动过大；爱柯迪短期超买且量能萎缩；维科技术与上工申贝亏损且PE无效；振华重工流动性不足、概念驱动</li><li>策略人工智能配对样本不足（同日配对3天，低于10天门槛），AI加减仓与规则组之间的超额差异不可验证，参考价值有限</li></ul></div>
+        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_watch">次日观察点</h3><ul class="bullet-list"><li>次日非ST涨停与跌停家数对比、封板率能否守住50%以上，以及最高连板高度是否止步于5板</li><li>全市场成交额能否维持在1.3万亿元上方，上涨家数占比是否自12.86%回升、中位涨跌幅是否收窄至-1%以内</li><li>前一日涨停股次日平均收益（当前+1.83%）是否转负，用以判定接力资金是否退潮</li><li>共识组合中带超买标记的广汇能源、爱柯迪次日量能与开收盘价位置，以及中谷物流可转债注册进展等公告事项追踪</li></ul></div>
       </div>
     </section>
     
@@ -341,7 +341,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
         <h2 data-i18n="sec_news">📰 市场热点与政策快讯</h2>
         <span class="badge">东方财富7x24</span>
       </div>
-      <ul class="bullet-list"><li><span class="badge">板块产业</span> <b>永福股份中标国能丰城泉塘电站二期60MW农光互补EPC总承包项目</b> <span class="dim small">东方财富7x24 12-23 16:41</span></li><li><span class="badge">市场要闻</span> <b>深圳盐田港2026年集装箱吞吐量突破1700万标准箱</b> <span class="dim small">东方财富7x24 12-23 16:37</span></li><li><span class="badge">公司动态</span> <b>石药创新：控股子公司SYS6070注射液启动I/II期临床试验</b> <span class="dim small">东方财富7x24 12-23 16:36</span></li><li><span class="badge">市场要闻</span> <b>湖南海利：终止收购丰乐农化51%股权</b> <span class="dim small">东方财富7x24 12-23 16:32</span></li><li><span class="badge">市场要闻</span> <b>上港集团：宋晓东辞去总裁等职位</b> <span class="dim small">东方财富7x24 12-23 16:31</span></li><li><span class="badge">宏观政策</span> <b>莎普爱思：公司未通过高新技术企业重新认定</b> <span class="dim small">东方财富7x24 12-23 16:28</span></li></ul>
+      <ul class="bullet-list"><li><span class="badge">市场要闻</span> <b>日产重启与本田合并谈判</b> <span class="dim small">东方财富7x24 12-24 01:21</span></li><li><span class="badge">市场要闻</span> <b>Meta将于2月为青少年账户在Instagram上设置默认每日2小时使用上限 Meta称该调整源于与52个州总检察长达成的协议</b> <span class="dim small">东方财富7x24 12-24 00:42</span></li><li><span class="badge">市场要闻</span> <b>建邦科技：33.28万股限售股将于12月29日解禁</b> <span class="dim small">东方财富7x24 12-23 23:56</span></li><li><span class="badge">海外市场</span> <b>铜冠矿建：子公司中标1.73亿美元海外矿建项目</b> <span class="dim small">东方财富7x24 12-23 23:56</span></li><li><span class="badge">市场要闻</span> <b>*ST康乐：首席运营官任峥琦因个人原因离任</b> <span class="dim small">东方财富7x24 12-23 23:56</span></li><li><span class="badge">公司动态</span> <b>长江能科：控股股东拟增持1000万至2000万元</b> <span class="dim small">东方财富7x24 12-23 23:56</span></li></ul>
     </section>
     
   
@@ -370,7 +370,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
       <p class="dim small" style="margin:10px 0 0;" data-i18n="pat_wf_boundary_note_stats" data-i18n-vars="{&quot;mid&quot;: &quot;2026-07-29&quot;, &quot;n&quot;: 480}">注：Walk-Forward H1 严格按实际退出日 &lt; 2026-07-29 截断（累计剔除 480 条跨界信号），避免 H2 价格区间泄漏进逆风判定。</p>
     </section>
     
-  <footer><span data-i18n="disclaimer">仅供量化研究与复盘观察，不构成投资建议。</span> · <span data-i18n="footer_tag">量化形态观测与回测基准</span> · <a href="https://github.com/ZhuLinsen/alphasift?utm_source=daily_report_footer" data-i18n="footer_repo">GitHub 开源仓库</a> · <a href="https://github.com/ZhuLinsen/alphasift/discussions?utm_source=daily_report_footer" data-i18n="footer_discuss">策略讨论与反馈</a> · Generated 2026-12-23T08:47:13.471499+00:00</footer>
+  <footer><span data-i18n="disclaimer">仅供量化研究与复盘观察，不构成投资建议。</span> · <span data-i18n="footer_tag">量化形态观测与回测基准</span> · <a href="https://github.com/ZhuLinsen/alphasift?utm_source=daily_report_footer" data-i18n="footer_repo">GitHub 开源仓库</a> · <a href="https://github.com/ZhuLinsen/alphasift/discussions?utm_source=daily_report_footer" data-i18n="footer_discuss">策略讨论与反馈</a> · Generated 2026-12-23T17:30:17.460787+00:00</footer>
 </main>
 <script>
 (function () {
