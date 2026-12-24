@@ -270,7 +270,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
     <div class="meta-row">
       <span><span data-i18n="meta_tdate">交易日</span> <b>2026-12-24</b></span>
       <span>· <span data-i18n="meta_pdate">数据包</span> <code>2026-12-24</code></span>
-      <span class="badge ok" data-i18n="badge_sync">数据同步</span>
+      <span class="badge warn" data-i18n="badge_stale">旧包降级</span>
       <span>· <span data-i18n="meta_policy">口径：</span><code data-i18n="policy_cn_slice">仅A股 · 情绪仅切片观察</code></span>
     </div>
     <nav class="sec-pills no-print" aria-label="Section navigation">
@@ -283,25 +283,25 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
       <a class="sec-pill" href="#patterns" data-i18n="nav_patterns">形态雷达</a>
     </nav>
   </header>
-  
-  
+  <div class="stale-banner" data-i18n="stale_banner" data-i18n-vars="{&quot;pack&quot;: &quot;2026-12-24&quot;, &quot;exp&quot;: &quot;2026-12-25&quot;, &quot;reason&quot;: &quot;pack_trade_date=2026-12-24 &lt; expected_trade_date=2026-12-25&quot;}">⚠️ <b>旧包降级模式</b>：数据包日期 <code>2026-12-24</code> 落后于目标交易日 <code>2026-12-25</code>（pack_trade_date=2026-12-24 &lt; expected_trade_date=2026-12-25），数据仅供观察，已自动拦截未强制 IM 推送。</div>
+  <div class="notice"><span data-i18n="deg_prefix">降级说明：</span>Stale pack: pack_trade_date=2026-12-24 &lt; expected_trade_date=2026-12-25</div>
   
     <section class="panel brief-box" id="brief">
       <div class="sec-head"><h2 data-i18n="sec_brief">盘后要点综述</h2><span class="badge ai" data-i18n="brief_badge_llm" data-i18n-vars="{&quot;model&quot;: &quot;deepseek-flash&quot;}">AI 深度合成 · deepseek-flash</span></div>
-      <div class="brief-headline">震荡格局下涨跌家数比52.81%、中位涨幅0.15%，量能1.21万亿；涨停63家、封板率71.59%，但连板高度仅3板，跨策略共识集中于低估值大市值与航运物流方向。</div>
+      <div class="brief-headline">震荡格局下普涨略占优，涨跌家数比52.8%、涨停63家、封板率71.6%；跨策略共识集中在低波质量与稳健价值，行业配置偏向银行与设备、航运，高位股和题材热度过热仍需消化。</div>
       <div class="grid two-col">
         <div class="sub-panel">
           <h3 class="subhead" data-i18n="sub_regime">盘面宽度与情绪</h3>
-          <p class="prose">当日为震荡格局：上涨占比52.81%、涨跌幅中位数0.15%，分布基本对称（-3%至0%区间2149家、0%至3%区间2338家），极端涨跌家数均有限（跌超7%约56家、涨超7%约163家），无量能放大，成交1.21万亿。涨停63家、跌停13家，封板率71.59%，前日涨停个股今日平均收益1.58%，说明接力尚未被破坏；但连板高度仅3板，说明情绪难以继续向上打开。公司快讯多为个股事项，如兆易创新实控人累计增持约10.11亿元、国货航吸收合并子公司、普源精电约4874万元合同、伟明环保电解镍交割品牌、驰宏锌锗撤销行政处罚，对指数级风险偏好的边际推动有限。</p>
+          <p class="prose">当日市场处于震荡阶段：上涨个股占比52.81%、个股涨幅中位数+0.15%，收益分布主要落在-3%~0%（2149家）与0%~3%（2338家）两个区间，极端下跌（跌超7%）56家、涨超7%的163家。非ST涨停63家、跌停13家，封板率71.59%，最高连板仅3板，说明情绪没有全面升温；前一交易日涨停股平均收益+1.58%，赚钱效应温和但并未扩散。全市场成交额12058.13亿元，属于存量资金博弈。海外方面，纳斯达克中国金龙指数涨幅超3%，以及SpaceX发射计划、特斯拉Cybercab能耗表态、mRNA疗法进展等海外消息为主要外部信息，与国内盘面结构没有直接联系；一致魔芋限售股解禁为个股层面的供给变量。</p>
         </div>
         <div class="sub-panel">
           <h3 class="subhead" data-i18n="sub_consensus">策略共振与 AI 观察</h3>
-          <p class="prose">跨策略共识仅3只标的，且都来自以稳健价值和低波质量为代表的防守型策略：东航物流、广汇能源、海信视像；广汇能源同时覆盖规则与AI两个通道，但其说明提示当日主力资金净流出4379万，仅适合防守配置。行业集中度不高，银行6只（9.2%）、汽车与通用设备各4只（6.2%）、专用设备与港口航运各3只，权重偏低估值的蓝筹与周期。形态共振的3只标的均属实验性形态（箱体突破、单阳不破、双底突破），尚无生效确认。AI与规则名单重合度42.9%（双低选股66.7%）；但同日配对仅3天、不足10天门槛，暂不构成AI超额结论。</p>
+          <p class="prose">纳入跨策略共识名单的3只个股分别由低波质量与稳健价值、均衡多因子与稳健价值两类组合选出：东航物流（当日-0.38%，PE11.9）、广汇能源（持平，PE17.2，来源记录涉及石油石化行业当日净流入）、海信视像（+0.42%，但创历史新高且振幅偏高）。行业集中度上，银行出现6只、占9.2%，汽车与通用设备各4只、占6.2%，设备制造与航运港口方向清晰。人工智能观察方面，四个策略的AI与规则名单重合度为42.9%~66.7%；同日配对样本仅3天，低于10天门槛，AI与规则的超额差异暂不宜下结论。新增案例包括低波质量与稳健价值组合中的交通银行、中国海油，以及资金热度中的蓝思科技、卧龙电驱等公告干净的标的。</p>
         </div>
       </div>
       <div class="grid two-col" style="margin-top:10px;">
-        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_risk">风险提示</h3><ul class="bullet-list"><li>高位与过热风险集中在5只中度标记标的：海信视像创历史新高、RSI超买，九安医疗7天3板且换手过热，地铁设计、弘讯科技RSI超买并伴随估值与融资盘风险，创世纪处于60日下跌趋势且涉及诉讼。</li><li>策略共识存在行业同质化：银行占全部入选标的9.2%，多家AI组合提示银行集中度偏高，共同受净息差、资产质量预期和板块资金流出影响。</li><li>资金热度与均衡多因子候选池当日涨幅偏强、中位涨幅显著高于全市场，资金流状态多为冷却，存在集体高位回撤风险。</li><li>AI与规则配对样本天数不足，同时实验性形态尚未生效；相关个股的短线有效性未获验证。</li></ul></div>
-        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_watch">次日观察点</h3><ul class="bullet-list"><li>次日涨跌家数比能否守住50%上方、涨跌幅中位数是否维持正值，以确认震荡格局是否延续或转向。</li><li>涨停封板率与前日涨停股平均收益能否维持在正值区间，连板高度能否突破3板，以判断市场情绪强度是否回升。</li><li>成交额能否稳定在1.2万亿以上，以及银行、汽车、通用设备等集中赛道是否延续资金净流出。</li><li>风险标记标的创历史新高后的成交量、换手与价格表现，以及实验性形态个股的后续走势确认情况。</li></ul></div>
+        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_risk">风险提示</h3><ul class="bullet-list"><li>数据包标记为陈旧（pack_is_stale为真），本简报只适用于2026-12-24快照；次日有效性需以新数据核验。</li><li>5只风险等级为中等（medium）的标的集中表现为技术高位与交易过热特征（RSI超买、历史新高、换手过热、7天3板、诉讼与关联交易等），短线回撤风险集中。</li><li>银行股在多策略名单中同质化程度较高，净息差与资产质量预期变化下可能同步承压；资金流冷却状态标的偏多。</li><li>AI与规则的配对样本天数不足10天，任何AI调整后的相对优劣均不具有统计意义。</li></ul></div>
+        <div class="sub-panel"><h3 class="subhead" data-i18n="sub_watch">次日观察点</h3><ul class="bullet-list"><li>次日涨跌家数比、涨停家数与封板率能否维持在63家和71.6%附近，以及最高连板高度是否突破3板。</li><li>全市场成交额能否守在1.2万亿元附近，及前一交易日涨停股次日平均收益是否维持在正区间（当日+1.58%）。</li><li>银行、港口航运、专用设备、通用设备与汽车等集中行业的资金流向变化，及低波质量与稳健价值组合共识股（东航物流、广汇能源、海信视像）的后续表现。</li><li>风险等级为中等（medium）的各标的：海信视像、九安医疗、地铁设计、创世纪、弘讯科技，其高位波动与异常交易信号是否延续。</li></ul></div>
       </div>
     </section>
     
@@ -341,7 +341,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
         <h2 data-i18n="sec_news">📰 市场热点与政策快讯</h2>
         <span class="badge">东方财富7x24</span>
       </div>
-      <ul class="bullet-list"><li><span class="badge">市场要闻</span> <b>国货航：吸收合并全资子公司凤凰天津</b> <span class="dim small">东方财富7x24 12-24 16:41</span></li><li><span class="badge">市场要闻</span> <b>普源精电：签订约4874万元SPQ数字化阵列测控系统合同</b> <span class="dim small">东方财富7x24 12-24 16:40</span></li><li><span class="badge">市场要闻</span> <b>伟明环保：参股公司电解镍获上期所交割品牌注册同意</b> <span class="dim small">东方财富7x24 12-24 16:35</span></li><li><span class="badge">公司动态</span> <b>兆易创新：实控人朱一明完成增持计划 累计增持金额约10.11亿元</b> <span class="dim small">东方财富7x24 12-24 16:35</span></li><li><span class="badge">市场要闻</span> <b>驰宏锌锗：全资子公司收到撤销行政处罚决定书</b> <span class="dim small">东方财富7x24 12-24 16:32</span></li><li><span class="badge">公司动态</span> <b>东方海洋今日涨停 1家机构专用席位净买入1.74亿元</b> <span class="dim small">东方财富7x24 12-24 16:30</span></li></ul>
+      <ul class="bullet-list"><li><span class="badge">海外市场</span> <b>纳斯达克中国金龙指数涨幅超3%</b> <span class="dim small">东方财富7x24 12-25 00:59</span></li><li><span class="badge">市场要闻</span> <b>SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务</b> <span class="dim small">东方财富7x24 12-25 00:55</span></li><li><span class="badge">市场要闻</span> <b>马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里</b> <span class="dim small">东方财富7x24 12-25 00:36</span></li><li><span class="badge">市场要闻</span> <b>莫德纳与Recordati宣布丙酸血症mRNA疗法研究取得积极进展</b> <span class="dim small">东方财富7x24 12-25 00:11</span></li><li><span class="badge">市场要闻</span> <b>一致魔芋：690,064股限售股将于12月29日解禁</b> <span class="dim small">东方财富7x24 12-24 23:57</span></li><li><span class="badge">市场要闻</span> <b>菊乐股份：2293.26万股限售股将于12月29日解禁</b> <span class="dim small">东方财富7x24 12-24 23:57</span></li></ul>
     </section>
     
   
@@ -370,7 +370,7 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border
       <p class="dim small" style="margin:10px 0 0;" data-i18n="pat_wf_boundary_note_stats" data-i18n-vars="{&quot;mid&quot;: &quot;2026-07-30&quot;, &quot;n&quot;: 633}">注：Walk-Forward H1 严格按实际退出日 &lt; 2026-07-30 截断（累计剔除 633 条跨界信号），避免 H2 价格区间泄漏进逆风判定。</p>
     </section>
     
-  <footer><span data-i18n="disclaimer">仅供量化研究与复盘观察，不构成投资建议。</span> · <span data-i18n="footer_tag">量化形态观测与回测基准</span> · <a href="https://github.com/ZhuLinsen/alphasift?utm_source=daily_report_footer" data-i18n="footer_repo">GitHub 开源仓库</a> · <a href="https://github.com/ZhuLinsen/alphasift/discussions?utm_source=daily_report_footer" data-i18n="footer_discuss">策略讨论与反馈</a> · Generated 2026-12-24T08:46:07.180732+00:00</footer>
+  <footer><span data-i18n="disclaimer">仅供量化研究与复盘观察，不构成投资建议。</span> · <span data-i18n="footer_tag">量化形态观测与回测基准</span> · <a href="https://github.com/ZhuLinsen/alphasift?utm_source=daily_report_footer" data-i18n="footer_repo">GitHub 开源仓库</a> · <a href="https://github.com/ZhuLinsen/alphasift/discussions?utm_source=daily_report_footer" data-i18n="footer_discuss">策略讨论与反馈</a> · Generated 2026-12-24T17:25:23.329146+00:00</footer>
 </main>
 <script>
 (function () {
