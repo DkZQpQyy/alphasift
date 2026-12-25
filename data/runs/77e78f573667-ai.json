@@ -1,0 +1,528 @@
+{
+  "strategy": "volume_breakout",
+  "market": "cn",
+  "strategy_version": "1.2",
+  "strategy_category": "trend",
+  "snapshot_count": 5578,
+  "after_filter_count": 3,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "000088",
+      "name": "盐田港",
+      "final_score": 76.8412,
+      "screen_score": 79.901946608,
+      "llm_score": 78.0,
+      "ranking_reason": "screen_score 79.9居首，流动性100、动量81.8，突破20日区间4.6%且站上MA20，公告均为调研与股东会等中性事项。",
+      "risk_summary": "60日已涨16.2%、RSI超买，横盘仅9日未满10日，来源状态为资金流冷却，追高易回吐。",
+      "price": 5.23,
+      "change_pct": 5.02,
+      "amount": 598452358.75,
+      "total_mv": 27193297900.0,
+      "turnover_rate": 3.69,
+      "volume_ratio": 2.06,
+      "pe_ratio": 17.79041147,
+      "pb_ratio": 1.46527936,
+      "industry": "港口航运",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 16.2222,
+      "signal_score": 85.6778,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "overbought",
+      "breakout_20d_pct": 4.6,
+      "range_20d_pct": 19.59,
+      "volume_ratio_20d": 2.3362,
+      "body_pct": 5.6566,
+      "pullback_to_ma20_pct": 11.1111,
+      "consolidation_days_20d": 9,
+      "volatility_20d_pct": 34.5839,
+      "max_drawdown_20d_pct": -4.0512,
+      "atr_20_pct": 2.8394,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 63.4583,
+        "liquidity": 100.0,
+        "momentum": 81.7736,
+        "reversal": 5.0,
+        "activity": 75.0438,
+        "stability": 67.2213,
+        "size": 100.0,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.68,
+      "llm_sector": "港口航运",
+      "llm_theme": "深圳国资港口叠加机构调研密集",
+      "llm_tags": [
+        "价值",
+        "趋势",
+        "流动性",
+        "sector:港口航运",
+        "theme:深圳国资港口叠加机构调研密集",
+        "style_fit:贴合策略对大市值、高流动性和干净公告的偏好。"
+      ],
+      "llm_catalysts": [
+        "机构调研转增持",
+        "港口整合政策"
+      ],
+      "llm_risks": [
+        "横盘仅9日",
+        "RSI超买"
+      ],
+      "llm_thesis": "机构调研、董事会与股东会流程正常且没有负面公告，流动性、动量和市值容量等因子都排第一，属于资金与产业逻辑共振的顺周期标的。",
+      "llm_style_fit": "贴合策略对大市值、高流动性和干净公告的偏好。",
+      "llm_watch_items": [
+        "量比是否维持2以上",
+        "是否公布调研回应细节"
+      ],
+      "llm_invalidators": [
+        "跌破MA20",
+        "成交量萎缩至均量以下"
+      ],
+      "risk_score": 32.5,
+      "risk_level": "low",
+      "risk_penalty": 3.9,
+      "risk_flags": [
+        "rsi_overbought",
+        "横盘仅9日",
+        "RSI超买"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: capital_confirmed；风险: 横盘仅9日、RSI超买"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.6
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "横盘仅9日",
+            "RSI超买"
+          ],
+          "tags": [
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "002327",
+      "name": "富安娜",
+      "final_score": 54.8499,
+      "screen_score": 58.91656102933334,
+      "llm_score": 62.0,
+      "ranking_reason": "整理13日最充分、量比6.38全场最高，但换手6.63伴随小市值流动性33.3，放量更偏情绪驱动。",
+      "risk_summary": "小市值叠加低稳定性41.9，60日涨幅为负说明趋势未确立；回购注销限制性股票属于激励调整，不是增持。",
+      "price": 6.11,
+      "change_pct": 7.01,
+      "amount": 193994167.5,
+      "total_mv": 5094932496.0,
+      "turnover_rate": 6.63,
+      "volume_ratio": 6.38,
+      "pe_ratio": 16.33660752,
+      "pb_ratio": 1.44322522,
+      "industry": "服装家纺",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": -0.4886,
+      "signal_score": 66.0,
+      "ma_bullish": false,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "overbought",
+      "breakout_20d_pct": 2.1739,
+      "range_20d_pct": 19.2982,
+      "volume_ratio_20d": 4.2357,
+      "body_pct": 6.446,
+      "pullback_to_ma20_pct": 9.823,
+      "consolidation_days_20d": 13,
+      "volatility_20d_pct": 35.8606,
+      "max_drawdown_20d_pct": -5.102,
+      "atr_20_pct": 2.6678,
+      "daily_quality_score": 70.0,
+      "daily_quality_flags": "invalid_ohlc",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 90.375,
+        "liquidity": 33.3333,
+        "momentum": 74.3455,
+        "reversal": 5.0,
+        "activity": 70.0203,
+        "stability": 41.87,
+        "size": 33.3333,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.6,
+      "llm_sector": "服装家纺",
+      "llm_theme": "高股息价值与回购类事件驱动",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "事件",
+        "sector:服装家纺",
+        "theme:高股息价值与回购类事件驱动",
+        "style_fit:价值防守属性契合，但动量与板块联动弱于首选。"
+      ],
+      "llm_catalysts": [
+        "高股息资金流入",
+        "回购进展公告"
+      ],
+      "llm_risks": [
+        "小市值低流动性",
+        "高换手情绪化"
+      ],
+      "llm_thesis": "价值因子90.4为池内最高，横盘13日满足整理要求，量比6.38显著放量，并有回购类事件标签。",
+      "llm_style_fit": "价值防守属性契合，但动量与板块联动弱于首选。",
+      "llm_watch_items": [
+        "高股息板块资金是否延续",
+        "后续回购是否新增买入"
+      ],
+      "llm_invalidators": [
+        "量比回落至1以下",
+        "回吐7%涨幅跌破跳空位"
+      ],
+      "risk_score": 57.5,
+      "risk_level": "medium",
+      "risk_penalty": 6.9,
+      "risk_flags": [
+        "rsi_overbought",
+        "bad_daily_quality_flags",
+        "小市值低流动性",
+        "高换手情绪化"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: capital_confirmed；风险: 小市值低流动性、高换手情绪化"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.6
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "小市值低流动性",
+            "高换手情绪化"
+          ],
+          "tags": [
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "301599",
+      "name": "理奇智能",
+      "final_score": 48.9706,
+      "screen_score": 57.11774186666666,
+      "llm_score": 48.0,
+      "ranking_reason": "新闻仅为新股发行统计等泛化内容、无公司级催化；换手20.4%伴随PE49.6与PB5.67，risk偏高，因此排在最后。",
+      "risk_summary": "次新股高换手投机盘主导，估值明显偏高，60日仍为下跌趋势，反弹缺乏业绩支撑。",
+      "price": 28.22,
+      "change_pct": 5.42,
+      "amount": 329096082.43,
+      "total_mv": 12179752000.0,
+      "turnover_rate": 20.4,
+      "volume_ratio": 2.8,
+      "pe_ratio": 49.56238183,
+      "pb_ratio": 5.67058123,
+      "industry": "专用设备",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": -13.3825,
+      "signal_score": 66.0,
+      "ma_bullish": false,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "overbought",
+      "breakout_20d_pct": 2.2464,
+      "range_20d_pct": 20.5301,
+      "volume_ratio_20d": 2.7481,
+      "body_pct": 5.4953,
+      "pullback_to_ma20_pct": 8.6032,
+      "consolidation_days_20d": 12,
+      "volatility_20d_pct": 49.7048,
+      "max_drawdown_20d_pct": -6.8859,
+      "atr_20_pct": 4.7998,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 36.5417,
+        "liquidity": 66.6667,
+        "momentum": 68.9559,
+        "reversal": 5.0,
+        "activity": 43.9675,
+        "stability": 40.7428,
+        "size": 66.6667,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.5,
+      "llm_sector": "专用设备",
+      "llm_theme": "次新股高换手博弈",
+      "llm_tags": [
+        "趋势",
+        "活跃",
+        "sector:专用设备",
+        "theme:次新股高换手博弈",
+        "style_fit:波动与估值都偏离策略稳健偏好，只适合作为小仓位交易型配置。"
+      ],
+      "llm_catalysts": [
+        "与专业机构的共同投资落地",
+        "募投项目进展"
+      ],
+      "llm_risks": [
+        "次新股高换手",
+        "高估值趋势未反转"
+      ],
+      "llm_thesis": "60日跌幅13.4%后出现12日横盘筑底，MACD转多且量比2.8，属于超跌反弹型试探。",
+      "llm_style_fit": "波动与估值都偏离策略稳健偏好，只适合作为小仓位交易型配置。",
+      "llm_watch_items": [
+        "换手是否回落至10%以下",
+        "募投或订单公告"
+      ],
+      "llm_invalidators": [
+        "换手放大而股价滞涨",
+        "跌破横盘区下沿"
+      ],
+      "risk_score": 32.5,
+      "risk_level": "low",
+      "risk_penalty": 3.9,
+      "risk_flags": [
+        "rsi_overbought",
+        "次新股高换手",
+        "高估值趋势未反转"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项；风险: 次新股高换手、高估值趋势未反转"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": -0.6
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "次新股高换手",
+            "高估值趋势未反转"
+          ],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "77e78f573667-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "全市场跌多涨少（上涨占比13.2%），仅这三只候选逆势放量走强，属于弱市中的资金抱团股，适合快进快出但需要防止回落。",
+  "llm_selection_logic": "一是公告与新闻是否干净且出现增量催化；二是突破前的横盘天数、量比与换手是否同步放大；三是均线结构与板块联动，以及是否存在次新股高位换手风险。",
+  "llm_portfolio_risk": "三只候选都属于单一放量突破类，且RSI均超买；若资金流冷却，它们容易同步回吐；港口、家纺、次新股都缺少板块联动。",
+  "llm_coverage": 1.0,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=3",
+    "Candidate context row errors: fund_flow: provider cooldown active (skipped 3 candidates)"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": true,
+  "daily_enrich_count": 42,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [],
+  "saved_path": "track/data/runs/77e78f573667-ai.json",
+  "created_at": "2026-12-25T08:44:34.464141+00:00",
+  "portfolio_topic_exposure": {
+    "专用设备": {
+      "count": 1,
+      "share_pct": 33.33,
+      "codes": [
+        "301599"
+      ],
+      "overconcentrated": false
+    },
+    "基建航运": {
+      "count": 1,
+      "share_pct": 33.33,
+      "codes": [
+        "000088"
+      ],
+      "overconcentrated": false
+    },
+    "服装家纺": {
+      "count": 1,
+      "share_pct": 33.33,
+      "codes": [
+        "002327"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [],
+  "daily_source_counts": {
+    "pack": 42
+  },
+  "daily_quality_flag_counts": {
+    "invalid_ohlc": 1
+  },
+  "risk_control": {
+    "rank_weight": 0.4,
+    "candidate_count": 3,
+    "context_count": 3,
+    "flagged_codes": [],
+    "rules_codes": [
+      "000088",
+      "301599",
+      "002327"
+    ],
+    "picks": [
+      {
+        "code": "000088",
+        "name": "盐田港",
+        "price": 5.23,
+        "screen_score": 79.901946608,
+        "final_score": 78.4019,
+        "rank": 1
+      },
+      {
+        "code": "301599",
+        "name": "理奇智能",
+        "price": 28.22,
+        "screen_score": 57.11774186666666,
+        "final_score": 55.6177,
+        "rank": 2
+      },
+      {
+        "code": "002327",
+        "name": "富安娜",
+        "price": 6.11,
+        "screen_score": 58.91656102933334,
+        "final_score": 54.4166,
+        "rank": 3
+      }
+    ]
+  }
+}

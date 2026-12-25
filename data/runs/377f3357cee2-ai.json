@@ -1,0 +1,825 @@
+{
+  "strategy": "balanced_alpha",
+  "market": "cn",
+  "strategy_version": "1.3",
+  "strategy_category": "framework",
+  "snapshot_count": 5578,
+  "after_filter_count": 230,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "002738",
+      "name": "中矿资源",
+      "final_score": 77.9826,
+      "screen_score": 79.30434782608695,
+      "llm_score": 73.0,
+      "ranking_reason": "多维因子最均衡，但仅是大股东会等常规公告，缺少能推动重估的新变化。",
+      "risk_summary": "来源状态为资金流冷却，新闻显示有色板块单日流出4.88亿。",
+      "price": 32.56,
+      "change_pct": -0.09,
+      "amount": 612313491.65,
+      "total_mv": 23748771595.0,
+      "turnover_rate": 2.6,
+      "volume_ratio": 1.21,
+      "pe_ratio": 12.64211068,
+      "pb_ratio": 1.76550966,
+      "industry": "稀有金属",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 84.5109,
+        "liquidity": 80.8696,
+        "momentum": 56.2075,
+        "reversal": 62.17,
+        "activity": 79.0004,
+        "stability": 77.73,
+        "size": 81.3043,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.7,
+      "llm_sector": "稀有金属",
+      "llm_theme": "低估值、高稳定性资源龙头",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "稳定性",
+        "sector:稀有金属",
+        "theme:低估值、高稳定性资源龙头",
+        "style_fit:契合并重估值和安全边际的防守风格。"
+      ],
+      "llm_catalysts": [
+        "稀有金属价格企稳",
+        "资源产能释放"
+      ],
+      "llm_risks": [
+        "资金流冷却"
+      ],
+      "llm_thesis": "主评分79.3最高，价值84.5与稳定性77.7俱佳，PE12.64、PB1.77安全边际厚。",
+      "llm_style_fit": "契合并重估值和安全边际的防守风格。",
+      "llm_watch_items": [
+        "有色板块资金流向",
+        "稀土/锂盐价格"
+      ],
+      "llm_invalidators": [
+        "金属价格跌破成本",
+        "资金持续流出"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "资金流冷却"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality；风险: 资金流冷却"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.4
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "资金流冷却"
+          ],
+          "tags": [
+            "value_quality"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "688257",
+      "name": "新锐股份",
+      "final_score": 77.1018,
+      "screen_score": 76.83626086956521,
+      "llm_score": 78.0,
+      "ranking_reason": "唯一明确回购增持且估值、活跃度兼备的标的，整体基本面没有明显短板。",
+      "risk_summary": "来源状态标为资金流异常，单日概念冲高易回落，市值容量分仅38.7。",
+      "price": 27.53,
+      "change_pct": 0.62,
+      "amount": 564203736.0,
+      "total_mv": 10493999705.0,
+      "turnover_rate": 5.6,
+      "volume_ratio": 1.89,
+      "pe_ratio": 13.50235281,
+      "pb_ratio": 2.46799952,
+      "industry": "金属制品",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 72.2707,
+        "liquidity": 77.8261,
+        "momentum": 58.515,
+        "reversal": 52.94,
+        "activity": 81.3659,
+        "stability": 76.14,
+        "size": 38.6957,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.75,
+      "llm_sector": "金属制品/工业母机",
+      "llm_theme": "回购增持+工业母机概念",
+      "llm_tags": [
+        "价值",
+        "事件",
+        "活跃",
+        "sector:金属制品/工业母机",
+        "theme:回购增持+工业母机概念",
+        "style_fit:契合事件驱动+低估值的均衡风格。"
+      ],
+      "llm_catalysts": [
+        "回购增持落地",
+        "工业母机订单"
+      ],
+      "llm_risks": [
+        "资金流异常"
+      ],
+      "llm_thesis": "公告类别明确为回购增持，PE13.5偏低，工业母机概念涨3.04%提供产业热度。",
+      "llm_style_fit": "契合事件驱动+低估值的均衡风格。",
+      "llm_watch_items": [
+        "回购实际执行进度",
+        "资金流异常是否持续"
+      ],
+      "llm_invalidators": [
+        "回购停止或缩量",
+        "工业母机概念退潮"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "资金流异常"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项；风险: 资金流异常"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "资金流异常"
+          ],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "300438",
+      "name": "鹏辉能源",
+      "final_score": 74.3148,
+      "screen_score": 72.858,
+      "llm_score": 76.0,
+      "ranking_reason": "信息质量和回购增持双重支撑，估值低于候选池中位而稳定性达标。",
+      "risk_summary": "当日-1.25%走弱，动量仅52.4，锂电板块整体资金流冷却。",
+      "price": 32.38,
+      "change_pct": -1.25,
+      "amount": 668513367.41,
+      "total_mv": 16493491394.0,
+      "turnover_rate": 4.97,
+      "volume_ratio": 1.15,
+      "pe_ratio": 12.98731994,
+      "pb_ratio": 2.4608192,
+      "industry": "电源设备",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 73.4391,
+        "liquidity": 83.0435,
+        "momentum": 52.4375,
+        "reversal": 77.25,
+        "activity": 80.2761,
+        "stability": 74.25,
+        "size": 66.9565,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.72,
+      "llm_sector": "电源设备/锂电",
+      "llm_theme": "回购增持+反转修复",
+      "llm_tags": [
+        "价值",
+        "反转",
+        "事件",
+        "sector:电源设备/锂电",
+        "theme:回购增持+反转修复",
+        "style_fit:契合事件催化叠加超跌反转。"
+      ],
+      "llm_catalysts": [
+        "回购增持推进",
+        "储能需求回暖"
+      ],
+      "llm_risks": [
+        "动量偏弱"
+      ],
+      "llm_thesis": "来源置信度1.0，公告属回购增持，PE12.99偏低且反转分77.25，处超跌修复位。",
+      "llm_style_fit": "契合事件催化叠加超跌反转。",
+      "llm_watch_items": [
+        "主力资金是否转净流入",
+        "回购公告后续披露"
+      ],
+      "llm_invalidators": [
+        "回购规模不及预期",
+        "锂电价格再次下行"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "动量偏弱"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: 动量偏弱"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.4
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "动量偏弱"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 4,
+      "code": "002056",
+      "name": "横店东磁",
+      "final_score": 68.0065,
+      "screen_score": 73.01078260869566,
+      "llm_score": 68.0,
+      "ranking_reason": "估值与容量均衡且有融资资金迹象，但公告类别标为诉讼担保，且无业绩催化。",
+      "risk_summary": "控股股东股权结构变更叠加诉讼担保标签，治理信息需要核实。",
+      "price": 15.52,
+      "change_pct": 0.84,
+      "amount": 438790857.32,
+      "total_mv": 25246571388.0,
+      "turnover_rate": 1.72,
+      "volume_ratio": 2.13,
+      "pe_ratio": 14.58080851,
+      "pb_ratio": 2.37432596,
+      "industry": "电子器件",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 72.9435,
+        "liquidity": 71.7391,
+        "momentum": 59.23,
+        "reversal": 50.08,
+        "activity": 78.8271,
+        "stability": 75.48,
+        "size": 82.6087,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.65,
+      "llm_sector": "电子器件/磁材",
+      "llm_theme": "融资客加仓+磁材需求",
+      "llm_tags": [
+        "价值",
+        "活跃",
+        "sector:电子器件/磁材",
+        "theme:融资客加仓+磁材需求",
+        "style_fit:风格中性，适合作为分散配置。"
+      ],
+      "llm_catalysts": [
+        "磁材下游订单",
+        "控股股东变更推进"
+      ],
+      "llm_risks": [
+        "诉讼担保",
+        "股权结构变更"
+      ],
+      "llm_thesis": "量比2.13显示资金关注，融资客看好股之一，PE14.58估值合理。",
+      "llm_style_fit": "风格中性，适合作为分散配置。",
+      "llm_watch_items": [
+        "担保事项明细",
+        "融资余额变化"
+      ],
+      "llm_invalidators": [
+        "担保风险上升",
+        "量能回落至1以下"
+      ],
+      "risk_score": 20.0,
+      "risk_level": "low",
+      "risk_penalty": 2.4,
+      "risk_flags": [
+        "诉讼担保",
+        "股权结构变更"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项；风险: 诉讼担保、股权结构变更"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": -0.6
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "诉讼担保",
+            "股权结构变更"
+          ],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 5,
+      "code": "301580",
+      "name": "爱迪特",
+      "final_score": 54.5543,
+      "screen_score": 65.92382608695652,
+      "llm_score": 45.0,
+      "ranking_reason": "只有大宗交易和股东会通知，缺乏业绩或资金催化，容量和流动性双低。",
+      "risk_summary": "小市值高估值，机构资金难以进入，成交额仅1.68亿。",
+      "price": 39.79,
+      "change_pct": -0.13,
+      "amount": 168377523.74,
+      "total_mv": 5936284066.0,
+      "turnover_rate": 4.17,
+      "volume_ratio": 1.28,
+      "pe_ratio": 29.44985084,
+      "pb_ratio": 2.64176336,
+      "industry": "医疗器械",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 50.9598,
+        "liquidity": 28.2609,
+        "momentum": 56.0775,
+        "reversal": 62.69,
+        "activity": 83.746,
+        "stability": 77.61,
+        "size": 5.2174,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.4,
+      "llm_sector": "医疗器械",
+      "llm_theme": "小市值医疗器械",
+      "llm_tags": [
+        "小市值",
+        "sector:医疗器械",
+        "theme:小市值医疗器械",
+        "style_fit:不匹配当前以容量和安全边际为主的策略。"
+      ],
+      "llm_catalysts": [
+        "新品放量",
+        "机构调研"
+      ],
+      "llm_risks": [
+        "流动性不足",
+        "小市值"
+      ],
+      "llm_thesis": "稳定性77.6尚可，但流动性28.3、市值容量5.2最低档，PE29.45偏贵。",
+      "llm_style_fit": "不匹配当前以容量和安全边际为主的策略。",
+      "llm_watch_items": [
+        "成交额放大",
+        "业绩预告"
+      ],
+      "llm_invalidators": [
+        "成交额继续萎缩",
+        "估值无法消化"
+      ],
+      "risk_score": 20.0,
+      "risk_level": "low",
+      "risk_penalty": 2.4,
+      "risk_flags": [
+        "流动性不足",
+        "小市值"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项；风险: 流动性不足、小市值"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": -0.6
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "流动性不足",
+            "小市值"
+          ],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "377f3357cee2-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "全市场普跌（上涨占比13.2%、中位-3.21%），候选池逆势偏强（上涨占比60%），但资金流普遍冷却、主题热度均50，只适合做低估值防御排序。",
+  "llm_selection_logic": "先剔除减持、诉讼担保、治理动荡等风险提示，再比较回购增持等有利催化，最后看价值稳定性相对流动性、动量的均衡度，避免追逐单日涨幅。",
+  "llm_portfolio_risk": "稀有金属与锂电材料、设备占比偏高，共同受新能源产业链情绪和资金流冷却拖累，主题热度缺乏持续性验证，难以分散。",
+  "llm_coverage": 1.0,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=15",
+    "Candidate context row errors: 688257 fund_flow: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。 | fund_flow: provider cooldown active (skipped 13 candidates)",
+    "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=0/0 announcements=14/14"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [
+    "Portfolio concentration bucket=周期资源: penalized=3, codes=600549:稀有金属(-4.5),600256:煤炭/能源(-9.0),002407:化学新材料/氟化工(-13.5)",
+    "Portfolio concentration bucket=新能源: penalized=6, codes=603026:新能源(-4.5),300450:新能源(-9.0),000155:新能源(-13.5),300769:新能源(-13.5),300457:新能源(-13.5),+1 more",
+    "Portfolio concentration bucket=医药: penalized=1, codes=688073:医药(-4.5)",
+    "Portfolio hard cap bucket=周期资源: max=1, deferred=600549,600256,002407",
+    "Portfolio hard cap bucket=新能源: max=1, deferred=603026,300450,000155,300769,300457,603606",
+    "Portfolio hard cap bucket=医药: max=1, deferred=688073"
+  ],
+  "saved_path": "track/data/runs/377f3357cee2-ai.json",
+  "created_at": "2026-12-25T08:38:09.710989+00:00",
+  "portfolio_topic_exposure": {
+    "医药": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "301580"
+      ],
+      "overconcentrated": false
+    },
+    "周期资源": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "002738"
+      ],
+      "overconcentrated": false
+    },
+    "新能源": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "300438"
+      ],
+      "overconcentrated": false
+    },
+    "电子器件/磁材": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "002056"
+      ],
+      "overconcentrated": false
+    },
+    "金属制品/工业母机": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "688257"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [],
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "risk_control": {
+    "rank_weight": 0.4,
+    "candidate_count": 15,
+    "context_count": 15,
+    "flagged_codes": [],
+    "rules_codes": [
+      "002738",
+      "688257",
+      "002056",
+      "300438",
+      "300450"
+    ],
+    "picks": [
+      {
+        "code": "002738",
+        "name": "中矿资源",
+        "price": 32.56,
+        "screen_score": 79.30434782608695,
+        "final_score": 79.3043,
+        "rank": 1
+      },
+      {
+        "code": "688257",
+        "name": "新锐股份",
+        "price": 27.53,
+        "screen_score": 76.83626086956521,
+        "final_score": 76.8363,
+        "rank": 2
+      },
+      {
+        "code": "002056",
+        "name": "横店东磁",
+        "price": 15.52,
+        "screen_score": 73.01078260869566,
+        "final_score": 73.0108,
+        "rank": 3
+      },
+      {
+        "code": "300438",
+        "name": "鹏辉能源",
+        "price": 32.38,
+        "screen_score": 72.858,
+        "final_score": 72.858,
+        "rank": 4
+      },
+      {
+        "code": "300450",
+        "name": "先导智能",
+        "price": 30.13,
+        "screen_score": 71.84426086956522,
+        "final_score": 71.8443,
+        "rank": 5
+      }
+    ]
+  }
+}
