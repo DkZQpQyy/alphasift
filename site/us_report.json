@@ -7,7 +7,7 @@
     "us"
   ],
   "detail_url": "",
-  "generated_at": "2026-12-25T02:40:58.545794+00:00",
+  "generated_at": "2026-12-26T02:28:58.664064+00:00",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
     "blue_chip_income": "蓝筹收益质量",
@@ -344,42 +344,11 @@
     }
   ],
   "market_news": {
-    "items": [
-      {
-        "title": "[Replay] 12/18 (Fri) U.S. Stock Market Real-Time Closing Report | Nasdaq, S&P 500, Top 30 Market Cap",
-        "summary": "# [Replay] 12/18 (Fri) U.S. Stock Market Real-Time Closing Report / Nasdaq, S&P 500, Top 30 Market Cap ## Transcript 안녕…",
-        "published_at": "Sat, 19 Dec 2026",
-        "source": "Tavily",
-        "category": "市场要闻"
-      },
-      {
-        "title": "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today | Kiplinger",
-        "summary": "# Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today ## Sign up for Kiplinger’s Free Newsletters B…",
-        "published_at": "Mon, 21 Dec 2026",
-        "source": "Tavily",
-        "category": "市场要闻"
-      },
-      {
-        "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Plus – Micron-Aktie verliert",
-        "summary": "# Dow, S&P 500, Nasdaq: US-Börsen schließen im Plus – Micron-Aktie verliert - Der Dow-Jones-Index der Standardwerte sch…",
-        "published_at": "Fri, 18 Dec 2026",
-        "source": "Tavily",
-        "category": "市场要闻"
-      },
-      {
-        "title": "US stocks extend the rally. Nasdaq leads the way as buying broadens — TradingView News",
-        "summary": "# US stocks extend the rally. Nasdaq leads the way as buying broadens - Dow Industrial Average: +601.40 points or +1.23…",
-        "published_at": "Fri, 18 Dec 2026",
-        "source": "Tavily",
-        "category": "市场要闻"
-      }
-    ],
-    "sources": [
-      "Tavily"
-    ],
+    "items": [],
+    "sources": [],
     "errors": []
   },
   "degradation": [],
-  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-24)｜美股**\n- **美股**（2 组策略 · 2026-12-24）：FIS Fidelity(77.4分)、CTVA Corteva,(77.3分)、PURR Hyperliq(76.7分)\n**市场快讯**：[Replay] 12/18 (Fri) U.S. Stock Market Real-Time Closin\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 215
+  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-24)｜美股**\n- **美股**（2 组策略 · 2026-12-24）：FIS Fidelity(77.4分)、CTVA Corteva,(77.3分)、PURR Hyperliq(76.7分)\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 150
 }
