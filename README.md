@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-28T08:47:48+00:00 · 301 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-28T20:59:57+00:00 · 301 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -30,11 +30,11 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 | cn | 缩量回踩 | 13 | 40 | -0.53% | 38% | 0 | – | – |
 | cn | 放量突破 [AI] | 10 | 25 | -0.98% | 28% | 0 | – | – |
 | cn | 放量突破 | 13 | 33 | -0.11% | 30% | 0 | – | – |
-| hk | 全球低估值 | 10 | 25 | +2.12% | 80% | 0 | – | – |
+| hk | 全球低估值 | 10 | 20 | +2.20% | 80% | 0 | – | – |
 | in | 全球低估值 | 10 | 20 | -0.05% | 50% | 0 | – | – |
-| jp | 全球低估值 | 11 | 30 | +1.92% | 67% | 0 | – | – |
-| kr | 全球低估值 | 10 | 25 | +0.72% | 44% | 0 | – | – |
-| tw | 全球低估值 | 10 | 25 | +1.47% | 64% | 0 | – | – |
+| jp | 全球低估值 | 11 | 25 | +1.35% | 60% | 0 | – | – |
+| kr | 全球低估值 | 10 | 20 | -0.53% | 30% | 0 | – | – |
+| tw | 全球低估值 | 10 | 20 | +0.66% | 60% | 0 | – | – |
 | us | 全球低估值 | 10 | 25 | +0.78% | 64% | 0 | – | – |
 | us | US Momentum Quality | 10 | 25 | -1.29% | 32% | 0 | – | – |
 
@@ -57,7 +57,7 @@ Rules plus pre-model red flags use the original candidate pool. Only settled thr
 
 ## Latest session
 
-- **asia** finished 2026-12-28T08:46:19+00:00: 15/15 strategies ok
+- **asia** finished 2026-12-28T20:58:33+00:00: 0/0 strategies ok (15 skipped)
 - **us** finished 2026-12-26T02:28:47+00:00: 0/0 strategies ok (2 skipped)
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
